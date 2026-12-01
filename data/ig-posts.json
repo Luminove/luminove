@@ -1,11 +1,37 @@
 {
   "_note": "Instagramの公開済み投稿の一覧（ブログのInstagram導線用）。data/build-ig-follow.js が読む。更新は LUMINOVE_Instagram フォルダ（post_to_instagram.py と同じ場所）の sync_ig_posts.py（取得）→ node data/build-ig-follow.js --write（反映）。表示したくない投稿は show:false にする（次の更新でも引き継がれる）。",
-  "updated_at": "2026-11-24T20:31:17+09:00",
+  "updated_at": "2026-12-01T20:31:15+09:00",
   "account": {
     "username": "luminove_japan",
     "profile_url": "https://www.instagram.com/luminove_japan/"
   },
   "posts": [
+    {
+      "slug": "hand-cream-timing",
+      "article": "hand-cream-timing",
+      "permalink": "https://www.instagram.com/p/DgZ1KiYiXXA/",
+      "media_id": "18105125291644272",
+      "posted_at": "2026-12-01T20:04:56+09:00",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "slide_count": 6,
+      "cover": "/ig/hand-cream-timing/cover.webp",
+      "cover_title": "ハンドバーム、いつ塗ってる？",
+      "show": true
+    },
+    {
+      "slug": "reel-cushion-how-to-apply",
+      "article": null,
+      "permalink": "https://www.instagram.com/reel/DgM9HUhoOpr/",
+      "media_id": "18102268898108667",
+      "posted_at": "2026-11-26T20:04:42+09:00",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "slide_count": null,
+      "cover": null,
+      "cover_title": null,
+      "show": true
+    },
     {
       "slug": "winter-dry-skin-checklist",
       "article": "winter-dry-skin-checklist",
