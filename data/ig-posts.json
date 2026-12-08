@@ -1,11 +1,37 @@
 {
   "_note": "Instagramの公開済み投稿の一覧（ブログのInstagram導線用）。data/build-ig-follow.js が読む。更新は LUMINOVE_Instagram フォルダ（post_to_instagram.py と同じ場所）の sync_ig_posts.py（取得）→ node data/build-ig-follow.js --write（反映）。表示したくない投稿は show:false にする（次の更新でも引き継がれる）。",
-  "updated_at": "2026-12-01T20:31:15+09:00",
+  "updated_at": "2026-12-08T20:31:30+09:00",
   "account": {
     "username": "luminove_japan",
     "profile_url": "https://www.instagram.com/luminove_japan/"
   },
   "posts": [
+    {
+      "slug": "big-day-skincare-countdown",
+      "article": "big-day-skincare-countdown",
+      "permalink": "https://www.instagram.com/p/Dgr2obCCQb0/",
+      "media_id": "17973069594228564",
+      "posted_at": "2026-12-08T20:04:06+09:00",
+      "media_type": "CAROUSEL_ALBUM",
+      "media_product_type": "FEED",
+      "slide_count": 6,
+      "cover": "/ig/big-day-skincare-countdown/cover.webp",
+      "cover_title": "大事な日の前の逆算スキンケア",
+      "show": true
+    },
+    {
+      "slug": "reel-peeling-pack-how-to",
+      "article": null,
+      "permalink": "https://www.instagram.com/reel/Dge-vIzhH7f/",
+      "media_id": "18133068856839097",
+      "posted_at": "2026-12-03T20:05:06+09:00",
+      "media_type": "VIDEO",
+      "media_product_type": "REELS",
+      "slide_count": null,
+      "cover": null,
+      "cover_title": null,
+      "show": true
+    },
     {
       "slug": "hand-cream-timing",
       "article": "hand-cream-timing",
