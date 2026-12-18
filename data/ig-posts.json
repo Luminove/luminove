@@ -1,6 +1,6 @@
 {
   "_note": "Instagramの公開済み投稿の一覧（ブログのInstagram導線用）。data/build-ig-follow.js が読む。更新は LUMINOVE_Instagram フォルダ（post_to_instagram.py と同じ場所）の sync_ig_posts.py（取得）→ node data/build-ig-follow.js --write（反映）。表示したくない投稿は show:false にする（次の更新でも引き継がれる）。",
-  "updated_at": "2026-12-18T11:04:53+09:00",
+  "updated_at": "2026-12-18T11:57:32+09:00",
   "account": {
     "username": "luminove_japan",
     "profile_url": "https://www.instagram.com/luminove_japan/"
@@ -8,14 +8,14 @@
   "posts": [
     {
       "slug": "xmas-gift-budget",
-      "article": null,
+      "article": "xmas-gift-budget",
       "permalink": "https://www.instagram.com/p/DhDB5M0CZGl/",
       "media_id": "18125042728755555",
       "posted_at": "2026-12-17T20:05:05+09:00",
       "media_type": "CAROUSEL_ALBUM",
       "media_product_type": "FEED",
       "slide_count": 10,
-      "cover": null,
+      "cover": "/ig/xmas-gift-budget/cover.webp",
       "cover_title": "プレゼント、予算で選ぶなら",
       "show": true
     },
