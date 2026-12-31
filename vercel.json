@@ -1,4 +1,7 @@
 {
+  "redirects": [
+    { "source": "/blog/korean-hair-ampoule.html", "destination": "/blog/hair-oil-vs-ampoule.html", "statusCode": 301 }
+  ],
   "headers": [
     {
       "source": "/(.*)",
