@@ -31,6 +31,9 @@
     .order-receipt h2 { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.1rem; font-weight:500; color:var(--green-deep); margin-bottom:.3rem; }
     .order-receipt .receipt-note { font-size:.75rem; color:var(--text-light); margin-bottom:.8rem; }
     .order-receipt pre { font-family:var(--font-sans); font-size:.82rem; color:var(--text-dark); white-space:pre-wrap; word-break:break-word; line-height:1.7; margin:0; }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
   </style>
 </head>
 <body>

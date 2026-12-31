@@ -145,6 +145,9 @@
       .ig-band-actions .ig-btn { width: 100%; }
     }
     /* IGFOLLOW:CSS:END */
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
   </style>
 </head>
 <body>
@@ -231,7 +234,7 @@
       <img src="/images/maison-et-voyage-hand-balm-3types.webp" alt="ハンドクリーム・ハンドバーム、いつ塗る？" loading="lazy" style="object-position:center 52%" />
       <div class="blog-card-body">
         <span class="blog-card-tag">季節のケア / 手の乾燥</span>
-        <h2>ハンドクリーム・ハンドバーム、いつ塗る？　手洗い後・水仕事・寝る前のタイミング別ハンドケア</h2>
+        <h2>ハンドクリーム・ハンドバーム、いつ塗る？　手洗い後・水仕事・<span style="white-space:nowrap">寝る前の</span>タイミング別ハンドケア</h2>
         <p>手を洗ったあと、水仕事のあと、出かける前、夜・寝る前。量より「いつ塗るか」を決める4つのタイミングと、保存できる塗り残しチェックリスト。</p>
       </div>
     </a>

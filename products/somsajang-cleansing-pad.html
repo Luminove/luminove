@@ -249,6 +249,10 @@
     .type-card .type-tag.fresh { color:#1f5147; background:#dcefe8; }
     .type-card p { font-size:.85rem; color:var(--text-mid); margin:0; }
     @media (max-width:768px) { .type-grid { grid-template-columns:1fr; } }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
   </style>
 </head>
 <body>

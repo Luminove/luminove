@@ -170,6 +170,11 @@
     .footer-bottom a:hover { color: var(--green-light); }
     @media (max-width: 1024px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 768px) { #header nav { display: none; } .hamburger { display: flex; } .mobile-instagram-link { display: inline-flex; } .footer-grid { grid-template-columns: 1fr; gap: 2rem; } .related-grid { grid-template-columns: repeat(2,1fr); } .article-section h2 { font-size: 1.25rem; } }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    .name-nowrap { white-space: nowrap; }
+    @media (max-width: 480px) { h1.article-h1 { font-size: 1.6rem; } }
   </style>
 </head>
 <body>
@@ -214,7 +219,7 @@
       <h2>代表取締役プロフィール</h2>
       <div class="profile-card">
         <div class="profile-photo"><img src="/images/doctor-ookubo.webp" alt="大久保義徳" loading="lazy" /></div>
-        <h3>大久保 義徳（おおくぼ よしのり）</h3>
+        <h3><span class="name-nowrap">大久保 義徳</span><span class="name-nowrap">（おおくぼ よしのり）</span></h3>
         <p class="role">株式会社ルミノーブ 代表取締役 ／ 医師</p>
         <table>
           <tr><th>資格</th><td>医師</td></tr>
@@ -255,7 +260,7 @@
       <div class="profile-card">
         <table>
           <tr><th>会社名</th><td>株式会社ルミノーブ</td></tr>
-          <tr><th>代表取締役</th><td>池田 宏貴　大久保 義徳</td></tr>
+          <tr><th>代表取締役</th><td><span class="name-nowrap">池田 宏貴</span>　<span class="name-nowrap">大久保 義徳</span></td></tr>
           <tr><th>設立</th><td>2025年2月</td></tr>
           <tr><th>所在地</th><td>〒102-0094 東京都千代田区紀尾井町4番1号 ニューオータニガーデンコート28階</td></tr>
           <tr><th>事業内容</th><td>韓国コスメセレクトショップの運営・EC販売</td></tr>

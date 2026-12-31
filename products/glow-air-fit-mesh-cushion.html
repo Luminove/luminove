@@ -231,6 +231,10 @@
     .recommend-list li { position:relative; padding-left:1.6rem; margin-bottom:.7rem; font-size:.9rem; color:var(--text-mid); }
     .recommend-list li::before { content:"✓"; position:absolute; left:0; top:0; color:var(--green-mid); font-weight:600; }
     .shade-img { max-width:420px; margin:1rem auto; border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
   </style>
 </head>
 <body>

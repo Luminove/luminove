@@ -420,6 +420,10 @@
     details[open] .faq-icon { transform: rotate(45deg); }
     .faq-answer { padding: .25rem 0 1.2rem; color: var(--text-mid); line-height: 1.9; font-size: .95rem; }
 
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
   </style>
 </head>
 <body>

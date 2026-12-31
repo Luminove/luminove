@@ -2344,6 +2344,10 @@
     @media (max-width: 480px) {
       .brands-grid { grid-template-columns: 1fr; }
     }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .section-title { font-size: 1.75rem; } }
   </style>
 </head>
 <body>

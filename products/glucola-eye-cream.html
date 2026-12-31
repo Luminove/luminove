@@ -273,6 +273,10 @@
     .usage-steps li { position:relative; padding-left:2.2rem; margin-bottom:1rem; font-size:.9rem; color:var(--text-mid); }
     .usage-steps li::before { counter-increment:usage-step; content:counter(usage-step); position:absolute; left:0; top:-.1rem; width:1.5rem; height:1.5rem; border-radius:50%; background:var(--green-pale); color:var(--green-deep); font-size:.8rem; font-weight:600; display:flex; align-items:center; justify-content:center; }
     @media (max-width:768px) { .feature-grid { grid-template-columns:1fr; } }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
   </style>
 </head>
 <body>

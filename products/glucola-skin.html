@@ -226,6 +226,10 @@
       .article-section h2 { font-size:1.25rem; }
       .related-grid { grid-template-columns:repeat(2,1fr); }
     }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
   </style>
 </head>
 <body>
