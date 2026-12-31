@@ -2029,6 +2029,32 @@
     }
     .review-name { font-size: .85rem; color: #fff; font-weight: 500; }
     .review-meta { font-size: .72rem; color: rgba(255,255,255,.5); }
+    .reviews-hint { display: none; }
+    /* Phones and reduced motion: no auto-scroll, swipe through the cards instead */
+    @media (max-width: 768px), (prefers-reduced-motion: reduce) {
+      .reviews-track {
+        width: auto;
+        animation: none;
+        overflow-x: auto;
+        overflow-y: hidden;
+        overscroll-behavior-x: contain;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: .75rem;
+        scrollbar-color: rgba(255,255,255,.35) transparent;
+      }
+      .review-card { scroll-snap-align: start; }
+      .review-card[aria-hidden="true"] { display: none; }
+      .reviews-hint {
+        display: block; text-align: center;
+        font-size: .75rem; color: rgba(255,255,255,.7);
+        margin-top: 1rem; letter-spacing: .05em;
+      }
+    }
+    @media (max-width: 768px) {
+      .reviews-track { gap: 1rem; margin-top: 2rem; }
+      .review-card { width: 84%; padding: 1.5rem; }
+    }
 
     /* ===== STORES ===== */
     #stores { background: var(--cream); }
@@ -3466,6 +3492,7 @@
         </article>
       </div>
     </div>
+    <p class="reviews-hint">横にスライドできます</p>
     <p class="reviews-disclaimer" style="text-align:center; font-size:.78rem; color:#fff; margin-top:1.5rem; opacity:.85;">
       ※使用感には個人差があります。<br>
       ※お客様の声は個人の感想であり、効果効能を保証するものではありません。
