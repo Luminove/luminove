@@ -59,7 +59,7 @@
     a { color: inherit; text-decoration: none; }
     img { display: block; width: 100%; }
     #header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 72px; background: rgba(250,248,243,.92); backdrop-filter: blur(8px); box-shadow: 0 1px 12px rgba(45,74,62,.06); }
-    .logo { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 500; letter-spacing: .2em; color: var(--green-deep); }
+    .logo { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.75rem; font-weight: 500; letter-spacing: .2em; color: var(--green-deep); }
     .logo span { color: var(--green-mid); }
     #header nav { display: flex; gap: 2.5rem; align-items: center; }
     nav a { font-size: .8rem; letter-spacing: .15em; font-weight: 500; color: var(--text-mid); }
@@ -71,16 +71,16 @@
     .hamburger span { display: block; width: 24px; height: 2px; background: var(--green-deep); border-radius: 2px; }
     .mobile-nav { display: none; position: fixed; inset: 0; z-index: 1001; background: var(--cream); flex-direction: column; align-items: center; justify-content: center; gap: 1.3rem; overflow-y: auto; padding: 6rem 0 2rem; }
     .mobile-nav.open { display: flex; }
-    .mobile-nav a { font-family: var(--font-serif); font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
+    .mobile-nav a { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
     .mobile-nav a.btn-primary { color: #fff; font-size: 1.1rem; }
     .close-btn { position: absolute; top: 1.5rem; right: 5%; font-size: 1.75rem; cursor: pointer; color: var(--green-deep); background: none; border: none; }
     .btn-primary { display: inline-block; background: var(--green-deep); color: #fff; padding: .9rem 2.4rem; border-radius: 50px; font-size: .85rem; letter-spacing: .12em; font-weight: 500; }
 
     .blog-hero { max-width: 1000px; margin: 0 auto; padding: 130px 5% 2rem; text-align: center; }
     .blog-hero .tag { display: inline-block; font-size: .72rem; letter-spacing: .2em; font-weight: 500; color: var(--green-mid); background: var(--green-pale); padding: .4rem 1.2rem; border-radius: 50px; margin-bottom: 1.2rem; }
-    .blog-hero h1 { font-family: var(--font-serif); font-size: clamp(2rem,5vw,3rem); font-weight: 500; color: var(--green-deep); margin-bottom: 1rem; }
+    .blog-hero h1 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: clamp(2rem,5vw,3rem); font-weight: 500; color: var(--green-deep); margin-bottom: 1rem; }
     .blog-hero p { font-size: .95rem; color: var(--text-mid); max-width: 600px; margin: 0 auto; line-height: 1.9; }
-    .blog-hero .blog-hero-sub { font-family: var(--font-serif); font-size: 1.15rem; letter-spacing: .08em; color: var(--green-mid); margin-bottom: 1rem; }
+    .blog-hero .blog-hero-sub { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.15rem; letter-spacing: .08em; color: var(--green-mid); margin-bottom: 1rem; }
 
     .category-nav { max-width: 1000px; margin: 0 auto 2rem; padding: 0 5%; display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; }
     .category-nav a { font-size: .8rem; padding: .5rem 1.2rem; border-radius: 50px; border: 1px solid var(--green-pale); color: var(--text-mid); transition: var(--transition); }
@@ -92,7 +92,7 @@
     .blog-card img { aspect-ratio: 4/3; object-fit: cover; }
     .blog-card-body { padding: 1.2rem 1.3rem 1.4rem; }
     .blog-card-tag { font-size: .68rem; letter-spacing: .1em; color: var(--green-mid); font-weight: 600; margin-bottom: .5rem; display: block; }
-    .blog-card h2 { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 500; color: var(--text-dark); line-height: 1.5; margin-bottom: .6rem; }
+    .blog-card h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.15rem; font-weight: 500; color: var(--text-dark); line-height: 1.5; margin-bottom: .6rem; }
     .blog-card p { font-size: .82rem; color: var(--text-mid); line-height: 1.7; }
 
     .back-link { text-align: center; margin: 2rem auto 4rem; }
@@ -127,7 +127,7 @@
     .ig-band { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.3fr); grid-template-areas: "head list" "actions list"; column-gap: 2.4rem; row-gap: 1.2rem; align-items: center; background: var(--green-mist); border-radius: var(--radius); padding: 2rem 2.2rem; margin: .6rem 0; }
     .ig-band--text { grid-template-columns: minmax(0,1fr); grid-template-areas: "head" "actions"; }
     .ig-band-head { grid-area: head; align-self: end; }
-    .ig-band-head h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); margin-bottom: .5rem; word-break: keep-all; overflow-wrap: anywhere; }
+    .ig-band-head h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.45rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); margin-bottom: .5rem; word-break: keep-all; overflow-wrap: anywhere; }
     .ig-band-desc { font-size: .85rem; color: var(--text-mid); line-height: 1.85; text-wrap: pretty; line-break: strict; word-break: auto-phrase; }
     .ig-band-list { grid-area: list; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; }
     .ig-band-list a { display: block; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 18px rgba(45,74,62,.12); transition: transform var(--transition); }
