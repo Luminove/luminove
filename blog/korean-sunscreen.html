@@ -176,6 +176,8 @@
     h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
     @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
     @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
+    /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
+    @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
 </style>
 </head>
 <body>
@@ -187,7 +189,7 @@
       <a href="/#brands">取扱ブランド</a>
       <a href="/#ingredients">成分</a>
       <a href="/#reviews">レビュー</a>
-      <a href="/#stores">取扱店</a>
+      <a href="/#stores">ご購入について</a>
       <a href="/blog/">ブログ</a>
       <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-nav">SHOP NOW</a>
     </nav>
@@ -203,7 +205,7 @@
     <a href="/#brands" class="mobile-link">取扱ブランド</a>
     <a href="/#ingredients" class="mobile-link">成分</a>
     <a href="/#reviews" class="mobile-link">レビュー</a>
-    <a href="/#stores" class="mobile-link">取扱店</a>
+    <a href="/#stores" class="mobile-link">ご購入について</a>
     <a href="/blog/" class="mobile-link">ブログ</a>
     <a href="/members/" target="_blank" rel="noopener" class="mobile-link">MEMBER ONLY</a>
     <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-primary mobile-link">SHOP NOW</a>
