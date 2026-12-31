@@ -2375,6 +2375,35 @@
     @media (max-width: 480px) {
       .brands-grid { grid-template-columns: 1fr; }
     }
+    /* ===== 新しい年の、はじめの1品（最初の画面の外に置く帯） ===== */
+    #first-picks { padding: 64px 5% 80px; background: var(--cream); }
+    .first-picks-inner { max-width: 1100px; margin: 0 auto; border-top: 1px solid var(--green-pale); padding-top: 56px; }
+    .first-picks-head { text-align: center; margin-bottom: 2.2rem; }
+    .first-picks-head .section-title { font-size: clamp(1.7rem, 3vw, 2.4rem); margin-bottom: .6rem; }
+    .first-picks-head .section-desc { margin: 0 auto; word-break: auto-phrase; }
+    .first-picks-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; }
+    .first-pick { display: flex; flex-direction: column; background: var(--warm-white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: box-shadow var(--transition), transform var(--transition); }
+    .first-pick:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+    .first-pick-img { aspect-ratio: 1; background: var(--green-mist); overflow: hidden; }
+    .first-pick-img img { width: 100%; height: 100%; object-fit: cover; }
+    .first-pick-body { display: flex; flex-direction: column; flex: 1; padding: 1rem 1.1rem 1.2rem; }
+    .first-pick-cat { font-size: .7rem; letter-spacing: .08em; font-weight: 500; color: var(--green-mid); margin-bottom: .25rem; }
+    .first-pick-name { flex: 1; font-size: .92rem; font-weight: 500; line-height: 1.5; color: var(--text-dark); margin-bottom: .6rem; word-break: auto-phrase; }
+    .first-pick-price { font-size: .98rem; font-weight: 500; color: var(--green-deep); }
+    .first-pick-price .vol { font-size: .78rem; font-weight: 400; color: var(--text-mid); margin-right: .4rem; }
+    .first-pick-price small { font-size: .7rem; font-weight: 400; color: var(--text-light); }
+    .first-pick-more { font-size: .75rem; font-weight: 500; color: var(--green-mid); margin-top: .5rem; }
+    .fp-nw { white-space: nowrap; }
+    @media (max-width: 900px) { .first-picks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 480px) {
+      #first-picks { padding: 40px 5% 56px; }
+      .first-picks-inner { padding-top: 40px; }
+      .first-picks-head .section-title { font-size: 1.6rem; }
+      .first-picks-grid { gap: .8rem; }
+      .first-pick-body { padding: .8rem .8rem 1rem; }
+      .first-pick-name { font-size: .84rem; }
+      .first-pick-price .vol { display: block; margin: 0 0 .1rem; }
+    }
     /* 見出しを言葉の途中で切れにくくする */
     h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
     @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
@@ -2441,6 +2470,55 @@
     <div class="scroll-hint">
       <span>SCROLL</span>
       <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- 新しい年の、はじめの1品 -->
+  <section id="first-picks" aria-labelledby="first-picks-title">
+    <div class="first-picks-inner">
+      <div class="first-picks-head reveal">
+        <p class="section-tag">New Year</p>
+        <h2 class="section-title" id="first-picks-title">新しい年の、<span class="fp-nw">はじめの1品</span></h2>
+        <p class="section-desc">拭き取り、化粧水、手もと、ベースメイク。<span class="fp-nw">使う場面のちがう4品です。</span></p>
+      </div>
+      <div class="first-picks-grid reveal">
+        <a href="/products/somsajang-cleansing-pad.html" class="first-pick">
+          <div class="first-pick-img"><img src="images/somsajang-duo-marble.webp" alt="SOMSAJANG クレンジングパッド モイスチャー・フレッシュ" loading="lazy" /></div>
+          <div class="first-pick-body">
+            <p class="first-pick-cat">拭き取りクレンジング</p>
+            <h3 class="first-pick-name">SOMSAJANG <span class="fp-nw">クレンジングパッド</span></h3>
+            <p class="first-pick-price"><span class="vol">7ml×10枚入</span>¥1,430<small>（税込）</small></p>
+            <p class="first-pick-more">商品ページを見る →</p>
+          </div>
+        </a>
+        <a href="/products/glucola-skin.html" class="first-pick">
+          <div class="first-pick-img"><img src="images/product-skin.webp" alt="グルコラ スキン（化粧水）" loading="lazy" /></div>
+          <div class="first-pick-body">
+            <p class="first-pick-cat">化粧水</p>
+            <h3 class="first-pick-name"><span class="fp-nw">グルコラ スキン</span></h3>
+            <p class="first-pick-price"><span class="vol">150ml</span>¥3,500<small>（税込）</small></p>
+            <p class="first-pick-more">商品ページを見る →</p>
+          </div>
+        </a>
+        <a href="/products/maison-et-voyage-hand-balm.html" class="first-pick">
+          <div class="first-pick-img"><img src="images/maison-et-voyage-hand-balm-3types.webp" alt="Maison et Voyage Hand Balmの3種類" loading="lazy" /></div>
+          <div class="first-pick-body">
+            <p class="first-pick-cat">ハンドバーム</p>
+            <h3 class="first-pick-name"><span class="fp-nw">Maison et Voyage</span> <span class="fp-nw">Hand Balm</span></h3>
+            <p class="first-pick-price"><span class="vol">60mL</span>¥3,300<small>（税込）</small></p>
+            <p class="first-pick-more">商品ページを見る →</p>
+          </div>
+        </a>
+        <a href="/products/glow-air-fit-mesh-cushion.html" class="first-pick">
+          <div class="first-pick-img"><img src="images/product-glowcushion.webp" alt="グルコラ グロー エアフィット メッシュクッション" loading="lazy" /></div>
+          <div class="first-pick-body">
+            <p class="first-pick-cat">ファンデーション</p>
+            <h3 class="first-pick-name"><span class="fp-nw">グルコラ グロー</span> <span class="fp-nw">エアフィット</span> <span class="fp-nw">メッシュクッション</span></h3>
+            <p class="first-pick-price"><span class="vol">15g</span>¥7,590<small>（税込）</small></p>
+            <p class="first-pick-more">商品ページを見る →</p>
+          </div>
+        </a>
+      </div>
     </div>
   </section>
 
