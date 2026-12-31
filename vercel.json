@@ -1,7 +1,12 @@
 {
   "redirects": [
     { "source": "/blog/korean-hair-ampoule.html", "destination": "/blog/hair-oil-vs-ampoule.html", "statusCode": 301 },
-    { "source": "/blog/rg3-what-is.html", "destination": "/ingredients/rg3.html", "statusCode": 301 }
+    { "source": "/blog/rg3-what-is.html", "destination": "/ingredients/rg3.html", "statusCode": 301 },
+    { "source": "/blog/pdrn-what-is.html", "destination": "/ingredients/pdrn.html", "statusCode": 301 },
+    { "source": "/blog/pdrn-skincare.html", "destination": "/ingredients/pdrn.html", "statusCode": 301 },
+    { "source": "/blog/pdrn-cream-how-to-choose.html", "destination": "/ingredients/pdrn.html", "statusCode": 301 },
+    { "source": "/blog/pdrn-nmn-cream.html", "destination": "/ingredients/pdrn.html", "statusCode": 301 },
+    { "source": "/blog/pdrn-after-treatment-skincare.html", "destination": "/ingredients/pdrn.html", "statusCode": 301 }
   ],
   "headers": [
     {
