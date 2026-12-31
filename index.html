@@ -1529,7 +1529,7 @@
       background: radial-gradient(circle, var(--green-pale) 0%, transparent 70%);
       pointer-events: none;
     }
-    .hero-text { position: relative; z-index: 1; }
+    .hero-text { position: relative; z-index: 1; min-width: 0; }
     .hero-seo-title {
       font-size: .72rem;
       letter-spacing: .1em;
@@ -1547,7 +1547,7 @@
     }
     .hero-title {
       font-family: var(--font-serif); font-variant-numeric: lining-nums;
-      font-size: clamp(2.8rem, 5vw, 5rem);
+      font-size: clamp(2.4rem, 4.6vw, 5rem);
       font-weight: 300;
       line-height: 1.15;
       color: var(--green-deep);
@@ -1563,6 +1563,7 @@
       line-height: 1.85;
       max-width: 440px;
       margin-bottom: 2.5rem;
+      word-break: auto-phrase;
     }
     .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
     .btn-primary {
@@ -2278,6 +2279,7 @@
       .br-mobile { display: inline; }
       .align-center { display: block; text-align: center; }
       .align-right { display: block; text-align: right; }
+      .hero-title { font-size: min(2.8rem, 10.6vw); }
       .hero-tag {
         display: table; max-width: 100%; box-sizing: border-box;
         margin: 0 auto 1.2rem;
@@ -2287,6 +2289,10 @@
       }
       .stores-desc { white-space: nowrap; font-size: .68rem; }
       .brand-story-title { text-align: center; }
+    }
+    /* 幅の狭いスマホでは、札を2行に折り返して画面の外にはみ出さないようにする */
+    @media (max-width: 380px) {
+      .hero-tag { white-space: normal; text-align: center; line-height: 1.6; word-break: auto-phrase; }
     }
 
     /* ===== BRAND FILTER TABS ===== */
@@ -2417,14 +2423,14 @@
       <h1 class="hero-seo-title">韓国コスメ・韓国スキンケアのセレクトショップ｜LUMINOVE</h1>
       <span class="hero-tag"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg> 医療の知見を活かして選定する韓国コスメセレクトショップ</span>
       <p class="hero-title">
-        光を纏う<br>
-        <em class="align-center">あなたらしい</em><br class="br-pc">
-        <span class="align-right">美しさへ</span>
+        成分で選ぶ、<br>
+        <em class="align-center">毎日の</em><br class="br-pc">
+        <span class="align-right">韓国スキンケア。</span>
       </p>
-      <p class="hero-sub">グルタチオン・PDRN・ナノコラーゲン・高麗人参由来成分など、美容分野で注目される成分コンセプトを持つ韓国ブランドを、成分・使用感・続けやすさを重視して選定しています。医療の知見も活かしながら、セレクトショップ「ルミノーブ」が、毎日のケアに取り入れやすい韓国コスメ・韓国スキンケアをお届けします。</p>
+      <p class="hero-sub">グルタチオン、PDRN、ナノコラーゲン、高麗人参由来の成分など。成分・使用感・続けやすさを見て、医療の知見も活かしながら、毎日のケアに取り入れやすい韓国コスメを選んでいます。</p>
       <div class="hero-cta">
-        <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-primary">今すぐ購入する</a>
-        <a href="#brands" class="btn-outline">取扱ブランド</a>
+        <a href="#products" class="btn-primary">商品を見る</a>
+        <a href="/hajimete/" class="btn-outline">はじめての方へ</a>
       </div>
     </div>
     <div class="hero-image reveal">
