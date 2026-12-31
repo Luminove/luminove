@@ -107,6 +107,8 @@
     .article-section th, .article-section td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--green-pale); vertical-align: top; }
     .article-section th { background: var(--green-pale); color: var(--green-deep); font-weight: 600; }
     .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .table-scroll-hint { display: none; }
+    @media (max-width: 520px) { .article-section p.table-scroll-hint { display: block; margin: 0 0 .35rem; text-align: right; font-size: .75rem; line-height: 1.5; font-weight: 500; color: var(--green-mid); letter-spacing: .05em; } }
     .table-scroll table { min-width: 480px; }
     .shade-img { max-width: 480px; margin: 1rem auto 1.5rem; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
     .shade-img img { height: auto; aspect-ratio: 1; }
@@ -260,6 +262,7 @@
 
     <section class="article-section" id="sec2">
       <h2>No.21とNo.23の違いを表で整理</h2>
+      <p class="table-scroll-hint" aria-hidden="true">横にスライドできます →</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th scope="col">項目</th><th scope="col">No.21 ライトベージュ</th><th scope="col">No.23 ナチュラルベージュ</th></tr></thead>
