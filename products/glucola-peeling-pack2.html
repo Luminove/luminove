@@ -426,6 +426,11 @@
     /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
     @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
     @media (max-height: 760px) { .mobile-nav { gap: .8rem; } }
+    /* ページの最後の購入の箱 */
+    .cta-end { max-width:800px; margin:0 auto 1rem; padding:0 1.5rem; }
+    .cta-box .cta-name { font-size:1rem; font-weight:500; color:var(--green-deep); line-height:1.6; margin-bottom:.2rem; }
+    .cta-box .cta-name span, .cta-box .cta-volume span { display:inline-block; }
+    .cta-box .cta-volume { font-size:.85rem; color:var(--text-light); margin-bottom:.4rem; }
   </style>
 </head>
 <body>
@@ -664,6 +669,15 @@
       <p class="faq-answer">LUMINOVEは、医師・大久保義徳が代表を務める株式会社ルミノーブが運営するセレクトショップです。大久保医師は商品の処方設計や製品開発は行っておらず、医療の知見を活かして成分やブランドの品質面を重視した商品選定に携わっています。「医師の知見を活かして選定」とは、こうした選定への関与を指しており、医薬品的な効能・効果を保証するものではありません。</p>
     </details>
   </section>
+
+    <div class="cta-end">
+      <div class="cta-box">
+        <p class="cta-name"><span>グルコラ</span> <span>ピリングパックⅡ</span></p>
+        <p class="cta-volume">50g</p>
+        <p class="price">¥5,500 <span>(税込)</span></p>
+        <a href="https://luminove.stores.jp/items/6a28accff848b11657db4664" target="_blank" rel="noopener" class="btn-primary">STORESで購入する →</a>
+      </div>
+    </div>
 
     <div class="back-link">
       <a href="/#products" class="btn-outline">他の商品を見る →</a>

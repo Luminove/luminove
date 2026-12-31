@@ -280,6 +280,11 @@
     /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
     @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
     @media (max-height: 760px) { .mobile-nav { gap: .8rem; } }
+    /* ページの最後の購入の箱 */
+    .cta-end { max-width:800px; margin:0 auto 1rem; padding:0 1.5rem; }
+    .cta-box .cta-name { font-size:1rem; font-weight:500; color:var(--green-deep); line-height:1.6; margin-bottom:.2rem; }
+    .cta-box .cta-name span, .cta-box .cta-volume span { display:inline-block; }
+    .cta-box .cta-volume { font-size:.85rem; color:var(--text-light); margin-bottom:.4rem; }
   </style>
 </head>
 <body>
@@ -484,6 +489,15 @@
     </details>
 
   </section>
+
+  <div class="cta-end">
+    <div class="cta-box">
+      <p class="cta-name"><span>ACN⁺</span> <span>ベルベリン</span> <span>クレンザー</span></p>
+      <p class="cta-volume">200ml</p>
+      <p class="price">¥6,000<span>（税込）</span></p>
+      <a href="https://luminove.stores.jp/items/69bb86ad59de6ba9ec7eed19" target="_blank" rel="noopener" class="btn-primary" aria-label="ACN⁺ ベルベリン クレンザーをSTORESで購入する">STORESで購入する →</a>
+    </div>
+  </div>
 
   <div class="back-link">
     <a href="/#products" class="btn-outline">他の商品を見る →</a>
