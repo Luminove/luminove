@@ -1,0 +1,11 @@
+{
+  "_readme": "記事の「購入の箱」の設定。反映は node data/build-buy-box.js --write、点検は --check。商品の名前・容量・値段・STORESのURL・写真は、商品ページ（products/<商品>.html）から読むので、ここには書かない。",
+  "_schema": {
+    "articles.<記事のslug>.top": "結論の箱のすぐ下に出す商品（products/ のファイル名から .html を取ったもの）。その記事がもともと紹介している商品だけ",
+    "articles.<記事のslug>.bottom": "記事の最後（商品CTAのすぐ下）に出す商品",
+    "articles.<記事のslug>.ingredient": "成分の記事のときだけ書く。data/ingredients.json の全成分にこの名前がない商品は、箱に出せない（エラーになる）",
+    "photo_position.<商品>": "写真を正方形に切り抜くときの位置（CSS の object-position）。書かなければ中央"
+  },
+  "articles": {},
+  "photo_position": {}
+}
