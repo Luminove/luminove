@@ -244,6 +244,12 @@
     /* 上の購入ボタンの下の、送料と発送の1行 */
     .article-hero .ship-note { font-size:.8rem; color:var(--text-mid); line-height:1.7; margin:.9rem auto 0; }
     .ship-note span { display:inline-block; }
+    /* 2つを見比べる表（3列） */
+    .spec-table.compare-table { table-layout:fixed; }
+    .spec-table.compare-table th, .spec-table.compare-table td { padding-right:.9rem; vertical-align:top; word-break:auto-phrase; }
+    .spec-table.compare-table th:last-child, .spec-table.compare-table td:last-child { padding-right:0; }
+    .spec-table.compare-table th { width:auto; }
+    .spec-table.compare-table th:first-child { width:5rem; }
   </style>
 </head>
 <body>
@@ -347,6 +353,15 @@
         <img src="../images/product-glowcushion-swatch.webp" alt="グルコラ グロー エアフィット メッシュクッションのカラースウォッチ（上：No.21 ライトベージュ、下：No.23 ナチュラルベージュ）" loading="lazy" />
       </div>
       <p style="font-size:.8rem;color:var(--text-light);text-align:center">No.21はライトベージュ、No.23はナチュラルベージュです</p>
+      <h3>No.21とNo.23の違い</h3>
+      <table class="spec-table compare-table">
+        <thead><tr><th scope="col">項目</th><th scope="col">No.21</th><th scope="col">No.23</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">色の名前</th><td>ライトベージュ</td><td>ナチュラルベージュ</td></tr>
+        <tr><th scope="row">色味</th><td>明るめ</td><td>標準的な色味</td></tr>
+        <tr><th scope="row">選ぶ目安</th><td>普段、明るめの色をお使いの方</td><td>標準的な肌色の方</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section class="article-section">
