@@ -28,6 +28,8 @@
  *       buy-cta-top-stores／buy-cta-bottom-stores … STORESへ（GA4の拡張計測の外部リンククリックで見られる）
  *       buy-cta-top-page／buy-cta-bottom-page     … サイトの商品ページへ
  *   - 箱に入れる文は、下の TITLE・NOTE とボタンの言葉だけ（成分や効き目の言葉は入れない）
+ *   - ボタンの読み上げ用の名前（aria-label）は、見える文字をそのまま先頭に置き、あとに商品名を付ける
+ *       （声で操作する人が、見えている言葉のままで押せるように）
  */
 const fs = require("fs");
 const path = require("path");
@@ -154,8 +156,8 @@ function buildBox(slug, pos, products, indent) {
       `          <p class="buy-price"><span class="vol">${esc(p.volume)}</span>${yen(p.price)}<span class="tax">（税込）</span></p>`,
       `        </div>`,
       `        <div class="buy-actions">`,
-      `          <a class="buy-btn buy-btn-primary buy-cta-${pos}-stores" href="${esc(p.url)}" ${LINK} aria-label="${esc(p.name)}をショップ（STORES）で見る">ショップで見る<small>（STORES）</small></a>`,
-      `          <a class="buy-btn buy-btn-sub buy-cta-${pos}-page" href="/products/${p.id}.html" aria-label="${esc(p.name)}の商品ページを見る">商品ページを見る</a>`,
+      `          <a class="buy-btn buy-btn-primary buy-cta-${pos}-stores" href="${esc(p.url)}" ${LINK} aria-label="ショップで見る（STORES）：${esc(p.name)}">ショップで見る<small>（STORES）</small></a>`,
+      `          <a class="buy-btn buy-btn-sub buy-cta-${pos}-page" href="/products/${p.id}.html" aria-label="商品ページを見る：${esc(p.name)}">商品ページを見る</a>`,
       `        </div>`,
       `      </li>`,
     ];
