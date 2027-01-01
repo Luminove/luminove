@@ -59,28 +59,28 @@
     a { color: inherit; text-decoration: none; }
     img { display: block; width: 100%; }
     #header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 72px; background: rgba(250,248,243,.92); backdrop-filter: blur(8px); box-shadow: 0 1px 12px rgba(45,74,62,.06); }
-    .logo { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 500; letter-spacing: .2em; color: var(--green-deep); }
+    .logo { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.75rem; font-weight: 500; letter-spacing: .2em; color: var(--green-deep); }
     .logo span { color: var(--green-mid); }
     #header nav { display: flex; gap: 2.5rem; align-items: center; }
     nav a { font-size: .8rem; letter-spacing: .15em; font-weight: 500; color: var(--text-mid); }
     .btn-nav { background: var(--green-deep); color: #fff !important; padding: .55rem 1.5rem; border-radius: 50px; font-size: .78rem; }
-    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px; }
+    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px; background: none; border: 0; -webkit-appearance: none; appearance: none; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
     .header-actions { display: flex; align-items: center; gap: 8px; }
     .mobile-instagram-link { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; color: var(--green-deep); text-decoration: none; }
     .mobile-instagram-link svg { width: 24px; height: 24px; display: block; }
     .hamburger span { display: block; width: 24px; height: 2px; background: var(--green-deep); border-radius: 2px; }
     .mobile-nav { display: none; position: fixed; inset: 0; z-index: 1001; background: var(--cream); flex-direction: column; align-items: center; justify-content: center; gap: 1.3rem; overflow-y: auto; padding: 6rem 0 2rem; }
     .mobile-nav.open { display: flex; }
-    .mobile-nav a { font-family: var(--font-serif); font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
+    .mobile-nav a { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
     .mobile-nav a.btn-primary { color: #fff; font-size: 1.1rem; }
     .close-btn { position: absolute; top: 1.5rem; right: 5%; font-size: 1.75rem; cursor: pointer; color: var(--green-deep); background: none; border: none; }
     .btn-primary { display: inline-block; background: var(--green-deep); color: #fff; padding: .9rem 2.4rem; border-radius: 50px; font-size: .85rem; letter-spacing: .12em; font-weight: 500; }
 
     .blog-hero { max-width: 1000px; margin: 0 auto; padding: 130px 5% 2rem; text-align: center; }
     .blog-hero .tag { display: inline-block; font-size: .72rem; letter-spacing: .2em; font-weight: 500; color: var(--green-mid); background: var(--green-pale); padding: .4rem 1.2rem; border-radius: 50px; margin-bottom: 1.2rem; }
-    .blog-hero h1 { font-family: var(--font-serif); font-size: clamp(2rem,5vw,3rem); font-weight: 500; color: var(--green-deep); margin-bottom: 1rem; }
+    .blog-hero h1 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: clamp(2rem,5vw,3rem); font-weight: 500; color: var(--green-deep); margin-bottom: 1rem; }
     .blog-hero p { font-size: .95rem; color: var(--text-mid); max-width: 600px; margin: 0 auto; line-height: 1.9; }
-    .blog-hero .blog-hero-sub { font-family: var(--font-serif); font-size: 1.15rem; letter-spacing: .08em; color: var(--green-mid); margin-bottom: 1rem; }
+    .blog-hero .blog-hero-sub { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.15rem; letter-spacing: .08em; color: var(--green-mid); margin-bottom: 1rem; }
 
     .category-nav { max-width: 1000px; margin: 0 auto 2rem; padding: 0 5%; display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; }
     .category-nav a { font-size: .8rem; padding: .5rem 1.2rem; border-radius: 50px; border: 1px solid var(--green-pale); color: var(--text-mid); transition: var(--transition); }
@@ -92,7 +92,7 @@
     .blog-card img { aspect-ratio: 4/3; object-fit: cover; }
     .blog-card-body { padding: 1.2rem 1.3rem 1.4rem; }
     .blog-card-tag { font-size: .68rem; letter-spacing: .1em; color: var(--green-mid); font-weight: 600; margin-bottom: .5rem; display: block; }
-    .blog-card h2 { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 500; color: var(--text-dark); line-height: 1.5; margin-bottom: .6rem; }
+    .blog-card h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.15rem; font-weight: 500; color: var(--text-dark); line-height: 1.5; margin-bottom: .6rem; }
     .blog-card p { font-size: .82rem; color: var(--text-mid); line-height: 1.7; }
 
     .back-link { text-align: center; margin: 2rem auto 4rem; }
@@ -127,7 +127,7 @@
     .ig-band { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.3fr); grid-template-areas: "head list" "actions list"; column-gap: 2.4rem; row-gap: 1.2rem; align-items: center; background: var(--green-mist); border-radius: var(--radius); padding: 2rem 2.2rem; margin: .6rem 0; }
     .ig-band--text { grid-template-columns: minmax(0,1fr); grid-template-areas: "head" "actions"; }
     .ig-band-head { grid-area: head; align-self: end; }
-    .ig-band-head h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); margin-bottom: .5rem; word-break: keep-all; overflow-wrap: anywhere; }
+    .ig-band-head h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.45rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); margin-bottom: .5rem; word-break: keep-all; overflow-wrap: anywhere; }
     .ig-band-desc { font-size: .85rem; color: var(--text-mid); line-height: 1.85; text-wrap: pretty; line-break: strict; word-break: auto-phrase; }
     .ig-band-list { grid-area: list; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; }
     .ig-band-list a { display: block; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 18px rgba(45,74,62,.12); transition: transform var(--transition); }
@@ -145,6 +145,12 @@
       .ig-band-actions .ig-btn { width: 100%; }
     }
     /* IGFOLLOW:CSS:END */
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
+    @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
+    @media (max-height: 760px) { .mobile-nav { gap: .8rem; } }
   </style>
 </head>
 <body>
@@ -157,7 +163,7 @@
       <a href="/#brands">取扱ブランド</a>
       <a href="/#ingredients">成分</a>
       <a href="/#reviews">レビュー</a>
-      <a href="/#stores">取扱店</a>
+      <a href="/#stores">ご購入について</a>
       <a href="/blog/">ブログ</a>
       <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-nav">SHOP NOW</a>
     </nav>
@@ -173,8 +179,11 @@
     <a href="/#brands" class="mobile-link">取扱ブランド</a>
     <a href="/#ingredients" class="mobile-link">成分</a>
     <a href="/#reviews" class="mobile-link">レビュー</a>
-    <a href="/#stores" class="mobile-link">取扱店</a>
+    <a href="/#stores" class="mobile-link">ご購入について</a>
     <a href="/blog/" class="mobile-link">ブログ</a>
+    <a href="/hajimete/" class="mobile-link">はじめての方へ</a>
+    <a href="/faq/" class="mobile-link">よくあるご質問</a>
+    <a href="/gift/" class="mobile-link">贈りもの</a>
     <a href="/members/" target="_blank" rel="noopener" class="mobile-link">MEMBER ONLY</a>
     <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-primary mobile-link">SHOP NOW</a>
   </nav>
@@ -231,7 +240,7 @@
       <img src="/images/maison-et-voyage-hand-balm-3types.webp" alt="ハンドクリーム・ハンドバーム、いつ塗る？" loading="lazy" style="object-position:center 52%" />
       <div class="blog-card-body">
         <span class="blog-card-tag">季節のケア / 手の乾燥</span>
-        <h2>ハンドクリーム・ハンドバーム、いつ塗る？　手洗い後・水仕事・寝る前のタイミング別ハンドケア</h2>
+        <h2>ハンドクリーム・ハンドバーム、いつ塗る？　手洗い後・水仕事・<span style="white-space:nowrap">寝る前の</span>タイミング別ハンドケア</h2>
         <p>手を洗ったあと、水仕事のあと、出かける前、夜・寝る前。量より「いつ塗るか」を決める4つのタイミングと、保存できる塗り残しチェックリスト。</p>
       </div>
     </a>
@@ -469,14 +478,6 @@
         <p>冷やす・やさしく洗う・たっぷり保湿の基本ステップと、夏のUVケア・乾燥ケアのポイントを紹介。</p>
       </div>
     </a>
-    <a href="/blog/rg3-what-is.html" class="blog-card">
-      <img src="/images/product-rg3-serum.webp" alt="RG3（ジンセノサイドRG3）とは？" loading="lazy" />
-      <div class="blog-card-body">
-        <span class="blog-card-tag">成分解説 / RG3</span>
-        <h2>RG3（ジンセノサイドRG3）とは？高麗人参由来の希少成分を解説</h2>
-        <p>高麗人参のわずか0.001%以下しか含まれない希少成分RG3。韓国スキンケアで注目される理由と取り入れ方を解説。</p>
-      </div>
-    </a>
     <a href="/blog/glutathione-skincare.html" class="blog-card">
       <img src="/images/product-mgcream.webp" alt="グルタチオン化粧品とは？" loading="lazy" />
       <div class="blog-card-body">
@@ -491,30 +492,6 @@
         <span class="blog-card-tag">成分ブログ / ナノコラーゲン</span>
         <h2>ナノコラーゲン（300Da）とは？普通のコラーゲンとの違い</h2>
         <p>低分子化されたナノコラーゲンが韓国スキンケアで注目される理由を解説。</p>
-      </div>
-    </a>
-    <a href="/blog/pdrn-what-is.html" class="blog-card">
-      <img src="/images/product-rejun-cream-lab.webp" alt="PDRNとは？" loading="lazy" />
-      <div class="blog-card-body">
-        <span class="blog-card-tag">成分解説 / PDRN</span>
-        <h2>PDRNとは？サーモン由来DNA成分の仕組みと韓国スキンケアでの活用法</h2>
-        <p>美容分野で注目されるPDRNの成分コンセプトと、韓国スキンケアでの取り入れ方を解説。</p>
-      </div>
-    </a>
-    <a href="/blog/pdrn-skincare.html" class="blog-card">
-      <img src="/images/product-rejun-cream-flatlay.webp" alt="PDRN化粧品とは？" loading="lazy" />
-      <div class="blog-card-body">
-        <span class="blog-card-tag">成分ブログ / PDRN</span>
-        <h2>PDRN化粧品とは？韓国コスメで注目される理由</h2>
-        <p>PDRNが韓国スキンケアで注目される理由と、保湿ケア成分としての取り入れ方を解説。</p>
-      </div>
-    </a>
-    <a href="/blog/pdrn-nmn-cream.html" class="blog-card">
-      <img src="/images/product-rejun-cream-beakers.webp" alt="PDRN×NMNクリームとは？" loading="lazy" />
-      <div class="blog-card-body">
-        <span class="blog-card-tag">成分ブログ / PDRN×NMN</span>
-        <h2>PDRN×NMNクリームとは？組み合わせの理由を解説</h2>
-        <p>異なるアプローチを持つPDRNとNMNを組み合わせる理由を解説。</p>
       </div>
     </a>
     <a href="/blog/korean-skincare-routine.html" class="blog-card">
@@ -533,14 +510,6 @@
         <p>塗布から剥がすタイミングまでの正しいステップを解説。</p>
       </div>
     </a>
-    <a href="/blog/korean-hair-ampoule.html" class="blog-card">
-      <img src="/images/product-hairampoule-repair.webp" alt="韓国ヘアアンプルとは？" loading="lazy" />
-      <div class="blog-card-body">
-        <span class="blog-card-tag">ヘアケア / 韓国ヘアアンプル</span>
-        <h2>韓国ヘアアンプルとは？使い方と選び方</h2>
-        <p>なめらかな仕上がりを目指すホームケアアイテムを紹介。</p>
-      </div>
-    </a>
     <a href="/blog/hand-balm-gift.html" class="blog-card">
       <img src="/images/maison-et-voyage-hand-balm-lifestyle.webp" alt="Maison et Voyage ハンドバームとは？" loading="lazy" />
       <div class="blog-card-body">
@@ -550,19 +519,11 @@
       </div>
     </a>
     <a href="/blog/korean-skincare-recommended.html" class="blog-card">
-      <img src="/images/hero-all.webp" alt="韓国スキンケアおすすめ2026" loading="lazy" />
+      <img src="/images/hero-all.webp" alt="韓国スキンケアおすすめ" loading="lazy" />
       <div class="blog-card-body">
         <span class="blog-card-tag">韓国コスメ / セレクトガイド</span>
-        <h2>韓国スキンケアおすすめ2026年版</h2>
+        <h2>韓国スキンケアおすすめ</h2>
         <p>グルタチオン・PDRN・高麗人参由来成分で選ぶLUMINOVEセレクトを紹介。</p>
-      </div>
-    </a>
-    <a href="/blog/pdrn-cream-how-to-choose.html" class="blog-card">
-      <img src="/images/product-rejun-cream-wave.webp" alt="PDRNクリームの選び方" loading="lazy" />
-      <div class="blog-card-body">
-        <span class="blog-card-tag">選び方ガイド / PDRNクリーム</span>
-        <h2>PDRNクリームの選び方　韓国スキンケアで注目される理由</h2>
-        <p>配合成分・組み合わせ成分・使用感の確認ポイントを紹介。</p>
       </div>
     </a>
     <a href="/blog/glutathione-vs-niacinamide.html" class="blog-card">
@@ -587,14 +548,6 @@
         <span class="blog-card-tag">男性向けガイド / 韓国スキンケア</span>
         <h2>男性にも使いやすい韓国スキンケア　洗顔・保湿・UVケアの基本</h2>
         <p>洗顔・保湿・UVケアの基本ステップと選び方を紹介。</p>
-      </div>
-    </a>
-    <a href="/blog/pdrn-after-treatment-skincare.html" class="blog-card">
-      <img src="/images/product-rejun-cream.webp" alt="乾燥が気になる時の保湿ケアに注目されるPDRNスキンケア" loading="lazy" />
-      <div class="blog-card-body">
-        <span class="blog-card-tag">乾燥ケア / PDRNスキンケア</span>
-        <h2>乾燥が気になる時の保湿ケアに注目されるPDRNスキンケアとは？</h2>
-        <p>使用感の選び方と、肌状態に合わせた使用時の注意点をわかりやすく紹介。</p>
       </div>
     </a>
     <a href="/blog/acne-patch-how-to-use.html" class="blog-card">
@@ -642,10 +595,14 @@
         <ul>
           <li><a href="/#brands">取扱ブランド一覧</a></li>
           <li><a href="/#about">ブランドストーリー</a></li>
+          <li><a href="/hajimete/">はじめての方へ</a></li>
+          <li><a href="/faq/">よくあるご質問</a></li>
+          <li><a href="/gift/">贈りもの</a></li>
           <li><a href="/blog/">ブログ</a></li>
           <li><a href="/#supervisor">LUMINOVEの商品選定について</a></li>
           <li><a href="/doctor/">医師紹介</a></li>
           <li><a href="/members/" target="_blank" rel="noopener">MEMBER ONLY</a></li>
+          <li><a href="/privacy/">プライバシーについて</a></li>
           <li><a href="mailto:info@luminove.online">お問い合わせ</a></li>
         </ul>
       </div>
@@ -662,7 +619,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 LUMINOVE. All rights reserved.</p>
+      <p>© 2027 LUMINOVE. All rights reserved.</p>
       <a href="https://luminove.stores.jp/privacy_policy" target="_blank" rel="noopener">プライバシーポリシー</a>
       <a href="https://luminove.stores.jp/tokushoho" target="_blank" rel="noopener">特定商取引法に基づく表示</a>
     </div>

@@ -208,7 +208,7 @@ const CSS_ARTICLE = CSS_COMMON + `
 .ig-card-media:hover { transform: translateY(-2px); }
 .ig-card-media img { height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
 .ig-card-head { grid-area: head; }
-.ig-card-title { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); word-break: keep-all; overflow-wrap: anywhere; }
+.ig-card-title { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.3rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); word-break: keep-all; overflow-wrap: anywhere; }
 .ig-card-desc { grid-area: desc; margin-top: .4rem; font-size: .85rem; color: var(--text-mid); line-height: 1.85; text-wrap: pretty; line-break: strict; }
 @media (min-width: 561px) { .ig-card-desc { word-break: auto-phrase; } }
 .ig-card-actions { grid-area: actions; display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
@@ -233,7 +233,7 @@ const CSS_INDEX = CSS_COMMON + `
 .ig-band { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.3fr); grid-template-areas: "head list" "actions list"; column-gap: 2.4rem; row-gap: 1.2rem; align-items: center; background: var(--green-mist); border-radius: var(--radius); padding: 2rem 2.2rem; margin: .6rem 0; }
 .ig-band--text { grid-template-columns: minmax(0,1fr); grid-template-areas: "head" "actions"; }
 .ig-band-head { grid-area: head; align-self: end; }
-.ig-band-head h2 { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); margin-bottom: .5rem; word-break: keep-all; overflow-wrap: anywhere; }
+.ig-band-head h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.45rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); margin-bottom: .5rem; word-break: keep-all; overflow-wrap: anywhere; }
 .ig-band-desc { font-size: .85rem; color: var(--text-mid); line-height: 1.85; text-wrap: pretty; line-break: strict; word-break: auto-phrase; }
 .ig-band-list { grid-area: list; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .8rem; }
 .ig-band-list a { display: block; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 18px rgba(45,74,62,.12); transition: transform var(--transition); }

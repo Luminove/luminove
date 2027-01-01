@@ -78,7 +78,7 @@
         "handlingTime": {
           "@type": "QuantitativeValue",
           "minValue": 1,
-          "maxValue": 3,
+          "maxValue": 7,
           "unitCode": "DAY"
         },
         "transitTime": {
@@ -92,10 +92,7 @@
     "hasMerchantReturnPolicy": {
       "@type": "MerchantReturnPolicy",
       "applicableCountry": "JP",
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-      "merchantReturnDays": 8,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
     }
   }
 }
@@ -182,7 +179,7 @@
       box-shadow: 0 2px 24px rgba(45,74,62,.10);
     }
     .logo {
-      font-family: var(--font-serif);
+      font-family: var(--font-serif); font-variant-numeric: lining-nums;
       font-size: 1.75rem;
       font-weight: 500;
       letter-spacing: .2em;
@@ -211,6 +208,7 @@
     .hamburger {
       display: none; cursor: pointer; flex-direction: column;
       gap: 5px; padding: 4px;
+      background: none; border: 0; -webkit-appearance: none; appearance: none; min-width: 44px; min-height: 44px; align-items: center; justify-content: center;
     }
     .header-actions { display: flex; align-items: center; gap: 8px; }
     .mobile-instagram-link { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; color: var(--green-deep); text-decoration: none; }
@@ -230,7 +228,7 @@
       align-items: center; justify-content: center;
       gap: 1.3rem; overflow-y: auto; padding: 6rem 0 2rem; }
     .mobile-nav.open { display: flex; }
-    .mobile-nav a { font-family: var(--font-serif); font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
+    .mobile-nav a { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
     .mobile-nav a.btn-primary { color: #fff; font-size: 1.1rem; }
     .close-btn {
       position: absolute; top: 1.5rem; right: 5%;
@@ -287,7 +285,7 @@
       padding: .4rem 1.2rem; border-radius: 50px; margin-bottom: 1.2rem;
     }
     .article-hero h1 {
-      font-family: var(--font-serif);
+      font-family: var(--font-serif); font-variant-numeric: lining-nums;
       font-size: clamp(1.8rem, 4vw, 2.8rem);
       font-weight: 500; line-height: 1.4;
       color: var(--green-deep); margin-bottom: 1.2rem;
@@ -308,7 +306,7 @@
     }
     .article-section { margin-bottom: 3rem; }
     .article-section h2 {
-      font-family: var(--font-serif);
+      font-family: var(--font-serif); font-variant-numeric: lining-nums;
       font-size: 1.5rem; font-weight: 500;
       color: var(--green-deep); margin-bottom: 1rem;
       padding-bottom: .6rem; border-bottom: 1px solid var(--green-pale);
@@ -358,7 +356,7 @@
       border-radius: var(--radius); padding: 2.5rem 1.5rem; margin: 2rem 0;
     }
     .cta-box p { font-size: .92rem; color: var(--text-mid); margin-bottom: 1.5rem; }
-    .cta-box .price { font-family: var(--font-serif); font-size: 1.8rem; color: var(--green-deep); margin-bottom: .5rem; }
+    .cta-box .price { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.8rem; color: var(--green-deep); margin-bottom: .5rem; }
     .cta-box .price span { font-size: .85rem; color: var(--text-light); margin-left: .4rem; }
 
     .back-link { text-align: center; margin-bottom: 4rem; }
@@ -411,7 +409,7 @@
 
     /* ===== FAQ ===== */
     .faq-section { max-width: 800px; margin: 4rem auto; padding: 0 1.5rem; }
-    .faq-section h2 { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 500; color: var(--green-deep); margin-bottom: 2rem; padding-bottom: .75rem; border-bottom: 1px solid var(--green-pale); }
+    .faq-section h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.6rem; font-weight: 500; color: var(--green-deep); margin-bottom: 2rem; padding-bottom: .75rem; border-bottom: 1px solid var(--green-pale); }
     .faq-item { border-bottom: 1px solid var(--green-pale); }
     .faq-question { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; cursor: pointer; padding: 1.2rem 0; font-weight: 500; color: var(--text-dark); list-style: none; }
     .faq-question::marker { display: none; }
@@ -420,6 +418,21 @@
     details[open] .faq-icon { transform: rotate(45deg); }
     .faq-answer { padding: .25rem 0 1.2rem; color: var(--text-mid); line-height: 1.9; font-size: .95rem; }
 
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
+    /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
+    @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
+    @media (max-height: 760px) { .mobile-nav { gap: .8rem; } }
+    /* ページの最後の購入の箱 */
+    .cta-end { max-width:800px; margin:0 auto 1rem; padding:0 1.5rem; }
+    .cta-box .cta-name { font-size:1rem; font-weight:500; color:var(--green-deep); line-height:1.6; margin-bottom:.2rem; }
+    .cta-box .cta-name span, .cta-box .cta-volume span { display:inline-block; }
+    .cta-box .cta-volume { font-size:.85rem; color:var(--text-light); margin-bottom:.4rem; }
+    /* 上の購入ボタンの下の、送料と発送の1行 */
+    .article-hero .ship-note { font-size:.8rem; color:var(--text-mid); line-height:1.7; margin:.9rem auto 0; }
+    .ship-note span { display:inline-block; }
   </style>
 </head>
 <body>
@@ -433,7 +446,7 @@
       <a href="/#brands">取扱ブランド</a>
       <a href="/#ingredients">成分</a>
       <a href="/#reviews">レビュー</a>
-      <a href="/#stores">取扱店</a>
+      <a href="/#stores">ご購入について</a>
       <a href="/blog/">ブログ</a>
       <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-nav">SHOP NOW</a>
     </nav>
@@ -452,8 +465,11 @@
     <a href="/#brands" class="mobile-link">取扱ブランド</a>
     <a href="/#ingredients" class="mobile-link">成分</a>
     <a href="/#reviews" class="mobile-link">レビュー</a>
-    <a href="/#stores" class="mobile-link">取扱店</a>
+    <a href="/#stores" class="mobile-link">ご購入について</a>
     <a href="/blog/" class="mobile-link">ブログ</a>
+    <a href="/hajimete/" class="mobile-link">はじめての方へ</a>
+    <a href="/faq/" class="mobile-link">よくあるご質問</a>
+    <a href="/gift/" class="mobile-link">贈りもの</a>
     <a href="/members/" target="_blank" rel="noopener" class="mobile-link">MEMBER ONLY</a>
     <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-primary mobile-link">SHOP NOW</a>
   </nav>
@@ -474,6 +490,7 @@
       <img src="../images/product-hairampoule-repair.webp" alt="アフターサロンケア リペア ヘアアンプル" />
     </div>
     <a href="https://luminove.stores.jp/items/6996dacb39cb4e1f96c8a555" target="_blank" rel="noopener" class="btn-primary">STORESで購入する →</a>
+    <p class="ship-note"><span>¥10,000（税込）以上で送料無料。</span><span>ご注文から7日以内に発送します。</span></p>
   </section>
 
   <!-- ARTICLE BODY -->
@@ -606,7 +623,6 @@
     <div style="background:var(--green-mist);border-radius:12px;padding:1.2rem 1.5rem">
       <p style="font-size:.78rem;color:var(--text-light);letter-spacing:.1em;margin-bottom:.6rem">関連記事</p>
       <div style="display:flex;flex-wrap:wrap;gap:.6rem">
-        <a href="/blog/korean-hair-ampoule.html" style="display:inline-block;font-size:.82rem;font-weight:500;color:var(--green-deep);background:#fff;border:1px solid var(--green-pale);border-radius:50px;padding:.35rem 1rem;text-decoration:none;">韓国ヘアアンプルとは？ →</a>
         <a href="/blog/hair-oil-vs-ampoule.html" style="display:inline-block;font-size:.82rem;font-weight:500;color:var(--green-deep);background:#fff;border:1px solid var(--green-pale);border-radius:50px;padding:.35rem 1rem;text-decoration:none;">ヘアオイルとヘアアンプルはどう違う？ →</a>
       </div>
     </div>
@@ -642,6 +658,15 @@
       <p class="faq-answer">LUMINOVEは、医師・大久保義徳が代表を務める株式会社ルミノーブが運営するセレクトショップです。大久保医師は商品の処方設計や製品開発は行っておらず、医療の知見を活かして成分やブランドの品質面を重視した商品選定に携わっています。「医師の知見を活かして選定」とは、こうした選定への関与を指しており、医薬品的な効能・効果を保証するものではありません。</p>
     </details>
   </section>
+
+    <div class="cta-end">
+      <div class="cta-box">
+        <p class="cta-name"><span>アフターサロンケア</span> <span>リペア</span> <span>ヘアアンプル</span></p>
+        <p class="cta-volume">100ml</p>
+        <p class="price">¥3,520 <span>(税込)</span></p>
+        <a href="https://luminove.stores.jp/items/6996dacb39cb4e1f96c8a555" target="_blank" rel="noopener" class="btn-primary">STORESで購入する →</a>
+      </div>
+    </div>
 
     <div class="back-link">
       <a href="/#products" class="btn-outline">他の商品を見る →</a>
@@ -681,10 +706,14 @@
         <ul>
           <li><a href="/#brands">取扱ブランド一覧</a></li>
           <li><a href="/#about">ブランドストーリー</a></li>
+          <li><a href="/hajimete/">はじめての方へ</a></li>
+          <li><a href="/faq/">よくあるご質問</a></li>
+          <li><a href="/gift/">贈りもの</a></li>
           <li><a href="/blog/">ブログ</a></li>
           <li><a href="/#supervisor">LUMINOVEの商品選定について</a></li>
           <li><a href="/doctor/">医師紹介</a></li>
           <li><a href="/members/" target="_blank" rel="noopener">MEMBER ONLY</a></li>
+          <li><a href="/privacy/">プライバシーについて</a></li>
           <li><a href="mailto:info@luminove.online">お問い合わせ</a></li>
         </ul>
       </div>
@@ -701,7 +730,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 LUMINOVE. All rights reserved.</p>
+      <p>© 2027 LUMINOVE. All rights reserved.</p>
       <a href="https://luminove.stores.jp/privacy_policy" target="_blank" rel="noopener">プライバシーポリシー</a>
       <a href="https://luminove.stores.jp/tokushoho" target="_blank" rel="noopener">特定商取引法に基づく表示</a>
     </div>

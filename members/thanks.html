@@ -20,17 +20,20 @@
     body { font-family:var(--font-sans); color:var(--text-dark); background:var(--cream); line-height:1.8; }
     a { color:inherit; text-decoration:none; }
     header { padding:1.2rem 5%; background:rgba(250,248,243,.95); box-shadow:0 1px 12px rgba(45,74,62,.06); }
-    .logo { font-family:var(--font-serif); font-size:1.6rem; font-weight:500; letter-spacing:.2em; color:var(--green-deep); }
+    .logo { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.6rem; font-weight:500; letter-spacing:.2em; color:var(--green-deep); }
     .logo span { color:var(--green-mid); }
     main { max-width:560px; margin:0 auto; padding:4rem 1.5rem 5rem; text-align:center; }
     .card { background:#fff; border-radius:var(--radius); padding:2.5rem 2rem; box-shadow:var(--shadow); }
-    h1 { font-family:var(--font-serif); font-size:1.6rem; font-weight:500; color:var(--green-deep); margin-bottom:1rem; }
+    h1 { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.6rem; font-weight:500; color:var(--green-deep); margin-bottom:1rem; }
     p { font-size:.9rem; color:var(--text-mid); }
     .back { display:inline-block; margin-top:2rem; padding:.8rem 2.2rem; font-size:.85rem; color:#fff; background:var(--green-deep); border-radius:50px; }
     .order-receipt { margin-top:1.8rem; text-align:left; background:var(--green-mist); border-radius:var(--radius); padding:1.4rem 1.5rem; }
-    .order-receipt h2 { font-family:var(--font-serif); font-size:1.1rem; font-weight:500; color:var(--green-deep); margin-bottom:.3rem; }
+    .order-receipt h2 { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.1rem; font-weight:500; color:var(--green-deep); margin-bottom:.3rem; }
     .order-receipt .receipt-note { font-size:.75rem; color:var(--text-light); margin-bottom:.8rem; }
     .order-receipt pre { font-family:var(--font-sans); font-size:.82rem; color:var(--text-dark); white-space:pre-wrap; word-break:break-word; line-height:1.7; margin:0; }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
   </style>
 </head>
 <body>

@@ -66,7 +66,7 @@
         "handlingTime": {
           "@type": "QuantitativeValue",
           "minValue": 1,
-          "maxValue": 3,
+          "maxValue": 7,
           "unitCode": "DAY"
         },
         "transitTime": {
@@ -80,10 +80,7 @@
     "hasMerchantReturnPolicy": {
       "@type": "MerchantReturnPolicy",
       "applicableCountry": "JP",
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-      "merchantReturnDays": 8,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
     }
   }
   }
@@ -136,21 +133,21 @@
     img { display:block; width:100%; }
     #header { position:fixed; top:0; left:0; width:100%; z-index:1000; padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:72px; background:rgba(250,248,243,.82); backdrop-filter:blur(8px); box-shadow:0 1px 12px rgba(45,74,62,.06); transition:background var(--transition),box-shadow var(--transition); }
     #header.scrolled { background:rgba(250,248,243,.97); box-shadow:0 2px 24px rgba(45,74,62,.10); }
-    .logo { font-family:var(--font-serif); font-size:1.75rem; font-weight:500; letter-spacing:.2em; color:var(--green-deep); }
+    .logo { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.75rem; font-weight:500; letter-spacing:.2em; color:var(--green-deep); }
     .logo span { color:var(--green-mid); }
     #header nav { display:flex; gap:2.5rem; align-items:center; }
     nav a { font-size:.8rem; letter-spacing:.15em; font-weight:500; color:var(--text-mid); transition:color var(--transition); }
     nav a:hover { color:var(--green-deep); }
     .btn-nav { background:var(--green-deep); color:#fff !important; padding:.55rem 1.5rem; border-radius:50px; letter-spacing:.12em; font-size:.78rem; transition:background var(--transition),transform var(--transition) !important; }
     .btn-nav:hover { background:var(--green-mid); transform:translateY(-1px); }
-    .hamburger { display:none; cursor:pointer; flex-direction:column; gap:5px; padding:4px; }
+    .hamburger { display:none; cursor:pointer; flex-direction:column; gap:5px; padding:4px; background: none; border: 0; -webkit-appearance: none; appearance: none; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
     .header-actions { display: flex; align-items: center; gap: 8px; }
     .mobile-instagram-link { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; color: var(--green-deep); text-decoration: none; }
     .mobile-instagram-link svg { width: 24px; height: 24px; display: block; }
     .hamburger span { display:block; width:24px; height:2px; background:var(--green-deep); border-radius:2px; transition:var(--transition); }
     .mobile-nav { display:none; position:fixed; inset:0; z-index:1001; background:var(--cream); flex-direction:column; align-items:center; justify-content:center; gap: 1.3rem; overflow-y: auto; padding: 6rem 0 2rem; }
     .mobile-nav.open { display:flex; }
-    .mobile-nav a { font-family: var(--font-serif); font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
+    .mobile-nav a { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
     .mobile-nav a.btn-primary { color:#fff; font-size:1.1rem; }
     .close-btn { position:absolute; top:1.5rem; right:5%; font-size:1.75rem; cursor:pointer; color:var(--green-deep); background:none; border:none; }
     .btn-primary { display:inline-block; background:var(--green-deep); color:#fff; padding:.9rem 2.4rem; border-radius:50px; font-size:.85rem; letter-spacing:.12em; font-weight:500; text-align:center; transition:background var(--transition),transform var(--transition),box-shadow var(--transition); box-shadow:0 4px 20px rgba(45,74,62,.25); }
@@ -162,14 +159,14 @@
     .breadcrumb a:hover { color:var(--green-deep); }
     .article-hero { max-width:860px; margin:0 auto; padding:2rem 5% 3rem; text-align:center; }
     .article-tag { display:inline-block; font-size:.72rem; letter-spacing:.2em; font-weight:500; color:var(--green-mid); background:var(--green-pale); padding:.4rem 1.2rem; border-radius:50px; margin-bottom:1.2rem; }
-    .article-hero h1 { font-family:var(--font-serif); font-size:clamp(1.8rem,4vw,2.8rem); font-weight:500; line-height:1.4; color:var(--green-deep); margin-bottom:1.2rem; }
+    .article-hero h1 { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:clamp(1.8rem,4vw,2.8rem); font-weight:500; line-height:1.4; color:var(--green-deep); margin-bottom:1.2rem; }
     .article-hero h1 .h1-sub { font-size:.6em; }
     .br-mobile { display:none; }
     .article-lead { font-size:.95rem; color:var(--text-mid); line-height:1.9; max-width:640px; margin:0 auto 2rem; }
     .article-hero-img { max-width:360px; margin:0 auto 2rem; border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); }
     .article-body { max-width:720px; margin:0 auto; padding:0 5% 4rem; }
     .article-section { margin-bottom:3rem; }
-    .article-section h2 { font-family:var(--font-serif); font-size:1.5rem; font-weight:500; color:var(--green-deep); margin-bottom:1rem; padding-bottom:.6rem; border-bottom:1px solid var(--green-pale); }
+    .article-section h2 { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.5rem; font-weight:500; color:var(--green-deep); margin-bottom:1rem; padding-bottom:.6rem; border-bottom:1px solid var(--green-pale); }
     .article-section h3 { font-size:1.05rem; font-weight:600; color:var(--text-dark); margin:1.5rem 0 .6rem; }
     .article-section p { font-size:.9rem; color:var(--text-mid); margin-bottom:1rem; }
     .article-section ul,.article-section ol { font-size:.9rem; color:var(--text-mid); margin:0 0 1rem 1.4rem; line-height:1.9; }
@@ -190,11 +187,11 @@
     .spec-table th { width:8rem; color:var(--text-dark); font-weight:500; }
     .cta-box { text-align:center; background:var(--green-mist); border-radius:var(--radius); padding:2.5rem 1.5rem; margin:2rem 0; }
     .cta-box p { font-size:.92rem; color:var(--text-mid); margin-bottom:1.5rem; }
-    .cta-box .price { font-family:var(--font-serif); font-size:1.8rem; color:var(--green-deep); margin-bottom:.5rem; }
+    .cta-box .price { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.8rem; color:var(--green-deep); margin-bottom:.5rem; }
     .cta-box .price span { font-size:.85rem; color:var(--text-light); margin-left:.4rem; }
     .back-link { text-align:center; margin-bottom:4rem; }
     .faq-section { max-width:800px; margin:4rem auto; padding:0 1.5rem; }
-    .faq-section h2 { font-family:var(--font-serif); font-size:1.6rem; font-weight:500; color:var(--green-deep); margin-bottom:2rem; padding-bottom:.75rem; border-bottom:1px solid var(--green-pale); }
+    .faq-section h2 { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.6rem; font-weight:500; color:var(--green-deep); margin-bottom:2rem; padding-bottom:.75rem; border-bottom:1px solid var(--green-pale); }
     .faq-item { border-bottom:1px solid var(--green-pale); }
     .faq-question { display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; cursor:pointer; padding:1.2rem 0; font-weight:500; color:var(--text-dark); list-style:none; }
     .faq-question::marker,.faq-question::-webkit-details-marker { display:none; }
@@ -224,7 +221,7 @@
       .related-grid { grid-template-columns:repeat(2,1fr); }
     }
 
-    .product-catch { font-family:var(--font-serif); font-size:1.15rem; color:var(--green-mid); font-style:italic; margin:0 auto 1rem; max-width:520px; }
+    .product-catch { font-family:var(--font-serif); font-variant-numeric:lining-nums; font-size:1.15rem; color:var(--green-mid); font-style:italic; margin:0 auto 1rem; max-width:520px; }
     .product-tags { display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; list-style:none; margin:0 0 1.8rem; }
     .product-tags li { font-size:.76rem; letter-spacing:.05em; color:var(--green-deep); background:var(--warm-white); border:1px solid var(--green-pale); border-radius:50px; padding:.4rem 1.1rem; }
     .feature-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem; }
@@ -249,6 +246,21 @@
     .type-card .type-tag.fresh { color:#1f5147; background:#dcefe8; }
     .type-card p { font-size:.85rem; color:var(--text-mid); margin:0; }
     @media (max-width:768px) { .type-grid { grid-template-columns:1fr; } }
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
+    /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
+    @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
+    @media (max-height: 760px) { .mobile-nav { gap: .8rem; } }
+    /* ページの最後の購入の箱 */
+    .cta-end { max-width:800px; margin:0 auto 1rem; padding:0 1.5rem; }
+    .cta-box .cta-name { font-size:1rem; font-weight:500; color:var(--green-deep); line-height:1.6; margin-bottom:.2rem; }
+    .cta-box .cta-name span, .cta-box .cta-volume span { display:inline-block; }
+    .cta-box .cta-volume { font-size:.85rem; color:var(--text-light); margin-bottom:.4rem; }
+    /* 上の購入ボタンの下の、送料と発送の1行 */
+    .article-hero .ship-note { font-size:.8rem; color:var(--text-mid); line-height:1.7; margin:.9rem auto 0; }
+    .ship-note span { display:inline-block; }
   </style>
 </head>
 <body>
@@ -261,7 +273,7 @@
       <a href="/#brands">取扱ブランド</a>
       <a href="/#ingredients">成分</a>
       <a href="/#reviews">レビュー</a>
-      <a href="/#stores">取扱店</a>
+      <a href="/#stores">ご購入について</a>
       <a href="/blog/">ブログ</a>
       <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-nav">SHOP NOW</a>
     </nav>
@@ -279,8 +291,11 @@
     <a href="/#brands" class="mobile-link">取扱ブランド</a>
     <a href="/#ingredients" class="mobile-link">成分</a>
     <a href="/#reviews" class="mobile-link">レビュー</a>
-    <a href="/#stores" class="mobile-link">取扱店</a>
+    <a href="/#stores" class="mobile-link">ご購入について</a>
     <a href="/blog/" class="mobile-link">ブログ</a>
+    <a href="/hajimete/" class="mobile-link">はじめての方へ</a>
+    <a href="/faq/" class="mobile-link">よくあるご質問</a>
+    <a href="/gift/" class="mobile-link">贈りもの</a>
     <a href="/members/" target="_blank" rel="noopener" class="mobile-link">MEMBER ONLY</a>
     <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-primary mobile-link">SHOP NOW</a>
   </nav>
@@ -304,6 +319,7 @@
         <li>7ml×10枚</li>
     </ul>
     <a href="https://luminove.stores.jp/?category_id=699e755d4c088e0041f3c7cf" target="_blank" rel="noopener" class="btn-primary" aria-label="SOMSAJANG クレンジングパッドをSTORESで購入する">STORESで購入する →</a>
+    <p class="ship-note"><span>¥10,000（税込）以上で送料無料。</span><span>ご注文から7日以内に発送します。</span></p>
   </section>
 
 
@@ -496,6 +512,15 @@
 
   </section>
 
+  <div class="cta-end">
+    <div class="cta-box">
+      <p class="cta-name"><span>SOMSAJANG</span> <span>クレンジングパッド</span></p>
+      <p class="cta-volume">7ml×10枚入（各タイプ）</p>
+      <p class="price">¥1,430<span>（税込）</span></p>
+      <a href="https://luminove.stores.jp/?category_id=699e755d4c088e0041f3c7cf" target="_blank" rel="noopener" class="btn-primary" aria-label="SOMSAJANG クレンジングパッドをSTORESで購入する">STORESで購入する →</a>
+    </div>
+  </div>
+
   <div class="back-link">
     <a href="/#products" class="btn-outline">他の商品を見る →</a>
   </div>
@@ -531,10 +556,14 @@
         <ul>
           <li><a href="/#brands">取扱ブランド一覧</a></li>
           <li><a href="/#about">ブランドストーリー</a></li>
+          <li><a href="/hajimete/">はじめての方へ</a></li>
+          <li><a href="/faq/">よくあるご質問</a></li>
+          <li><a href="/gift/">贈りもの</a></li>
           <li><a href="/blog/">ブログ</a></li>
           <li><a href="/#supervisor">LUMINOVEの商品選定について</a></li>
           <li><a href="/doctor/">医師紹介</a></li>
           <li><a href="/members/" target="_blank" rel="noopener">MEMBER ONLY</a></li>
+          <li><a href="/privacy/">プライバシーについて</a></li>
           <li><a href="mailto:info@luminove.online">お問い合わせ</a></li>
         </ul>
       </div>
@@ -551,7 +580,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 LUMINOVE. All rights reserved.</p>
+      <p>© 2027 LUMINOVE. All rights reserved.</p>
       <a href="https://luminove.stores.jp/privacy_policy" target="_blank" rel="noopener">プライバシーポリシー</a>
       <a href="https://luminove.stores.jp/tokushoho" target="_blank" rel="noopener">特定商取引法に基づく表示</a>
     </div>

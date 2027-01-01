@@ -64,20 +64,20 @@
     a { color: inherit; text-decoration: none; }
     img { display: block; width: 100%; }
     #header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 72px; background: rgba(250,248,243,.92); backdrop-filter: blur(8px); box-shadow: 0 1px 12px rgba(45,74,62,.06); }
-    .logo { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 500; letter-spacing: .2em; color: var(--green-deep); }
+    .logo { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.75rem; font-weight: 500; letter-spacing: .2em; color: var(--green-deep); }
     .logo span { color: var(--green-mid); }
     #header nav { display: flex; gap: 2.5rem; align-items: center; }
     nav a { font-size: .8rem; letter-spacing: .15em; font-weight: 500; color: var(--text-mid); transition: color var(--transition); }
     nav a:hover { color: var(--green-deep); }
     .btn-nav { background: var(--green-deep); color: #fff !important; padding: .55rem 1.5rem; border-radius: 50px; font-size: .78rem; }
-    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px; }
+    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px; background: none; border: 0; -webkit-appearance: none; appearance: none; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
     .header-actions { display: flex; align-items: center; gap: 8px; }
     .mobile-instagram-link { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; color: var(--green-deep); text-decoration: none; }
     .mobile-instagram-link svg { width: 24px; height: 24px; display: block; }
     .hamburger span { display: block; width: 24px; height: 2px; background: var(--green-deep); border-radius: 2px; }
     .mobile-nav { display: none; position: fixed; inset: 0; z-index: 1001; background: var(--cream); flex-direction: column; align-items: center; justify-content: center; gap: 1.3rem; overflow-y: auto; padding: 6rem 0 2rem; }
     .mobile-nav.open { display: flex; }
-    .mobile-nav a { font-family: var(--font-serif); font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
+    .mobile-nav a { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.3rem; color: var(--green-deep); letter-spacing: .1em; }
     .mobile-nav a.btn-primary { color: #fff; font-size: 1.1rem; }
     .close-btn { position: absolute; top: 1.5rem; right: 5%; font-size: 1.75rem; cursor: pointer; color: var(--green-deep); background: none; border: none; }
     .btn-primary { display: inline-block; background: var(--green-deep); color: #fff; padding: .9rem 2.4rem; border-radius: 50px; font-size: .85rem; letter-spacing: .12em; font-weight: 500; text-align: center; transition: background var(--transition), transform var(--transition); }
@@ -88,7 +88,7 @@
     .breadcrumb a { color: var(--text-mid); }
     .article-hero { max-width: 860px; margin: 0 auto; padding: 2rem 5% 3rem; }
     .article-tag { display: inline-block; font-size: .72rem; letter-spacing: .2em; font-weight: 500; color: var(--green-mid); background: var(--green-pale); padding: .4rem 1.2rem; border-radius: 50px; margin-bottom: 1.2rem; }
-    .article-hero h1 { font-family: var(--font-serif); font-size: clamp(1.8rem,4vw,2.6rem); font-weight: 500; line-height: 1.4; color: var(--green-deep); margin-bottom: 1.2rem; }
+    .article-hero h1 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: clamp(1.8rem,4vw,2.6rem); font-weight: 500; line-height: 1.4; color: var(--green-deep); margin-bottom: 1.2rem; }
     .article-meta { font-size: .78rem; color: var(--text-light); margin-bottom: 2rem; }
     .article-lead { font-size: .95rem; color: var(--text-mid); border-left: 3px solid var(--green-light); padding-left: 1.2rem; margin-bottom: 2rem; line-height: 2; }
     .conclusion-box { background: var(--green-mist); border-radius: var(--radius); padding: 1.5rem 1.8rem; margin: 0 auto 2.5rem; max-width: 720px; }
@@ -96,7 +96,7 @@
     .conclusion-box .label { display: block; font-size: .72rem; letter-spacing: .15em; color: var(--green-mid); font-weight: 600; margin-bottom: .5rem; }
     .article-body { max-width: 720px; margin: 0 auto; padding: 0 5% 4rem; }
     .article-section { margin-bottom: 3rem; }
-    .article-section h2 { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 500; color: var(--green-deep); margin-bottom: 1rem; padding-bottom: .6rem; border-bottom: 1px solid var(--green-pale); }
+    .article-section h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.5rem; font-weight: 500; color: var(--green-deep); margin-bottom: 1rem; padding-bottom: .6rem; border-bottom: 1px solid var(--green-pale); }
     .article-section h3 { font-size: 1.05rem; font-weight: 600; color: var(--text-dark); margin: 1.5rem 0 .6rem; }
     .article-section p { font-size: .92rem; color: var(--text-mid); margin-bottom: 1rem; line-height: 1.9; }
     .article-section ul, .article-section ol { font-size: .92rem; color: var(--text-mid); margin: 0 0 1rem 1.4rem; line-height: 1.9; }
@@ -114,14 +114,14 @@
     .ingredient-links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
     .ingredient-links a { display: inline-block; font-size: .82rem; font-weight: 500; color: var(--green-deep); background: var(--green-mist); border: 1px solid var(--green-pale); border-radius: 50px; padding: .45rem 1.1rem; text-decoration: none; }
     .related-section { max-width: 720px; margin: 0 auto 3rem; padding: 0 5%; }
-    .related-section h2 { font-family: var(--font-serif); font-size: 1.4rem; color: var(--green-deep); margin-bottom: 1.5rem; padding-bottom: .5rem; border-bottom: 1px solid var(--green-pale); }
+    .related-section h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.4rem; color: var(--green-deep); margin-bottom: 1.5rem; padding-bottom: .5rem; border-bottom: 1px solid var(--green-pale); }
     .related-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; }
     .related-card { display: block; text-align: center; }
     .related-card img { border-radius: var(--radius); margin-bottom: .6rem; aspect-ratio: 1; object-fit: cover; }
     .related-card p { font-size: .82rem; color: var(--text-dark); font-weight: 500; }
     .back-link { text-align: center; margin: 2rem auto 4rem; }
     .faq-section { max-width: 720px; margin: 3rem auto; padding: 0 5%; }
-    .faq-section h2 { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 500; color: var(--green-deep); margin-bottom: 1.5rem; padding-bottom: .5rem; border-bottom: 1px solid var(--green-pale); }
+    .faq-section h2 { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.5rem; font-weight: 500; color: var(--green-deep); margin-bottom: 1.5rem; padding-bottom: .5rem; border-bottom: 1px solid var(--green-pale); }
     .faq-item { border-bottom: 1px solid var(--green-pale); }
     .faq-question { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; cursor: pointer; padding: 1.2rem 0; font-weight: 500; color: var(--text-dark); list-style: none; }
     .faq-question::marker, .faq-question::-webkit-details-marker { display: none; }
@@ -160,7 +160,7 @@
     .ig-card-media:hover { transform: translateY(-2px); }
     .ig-card-media img { height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
     .ig-card-head { grid-area: head; }
-    .ig-card-title { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); word-break: keep-all; overflow-wrap: anywhere; }
+    .ig-card-title { font-family: var(--font-serif); font-variant-numeric: lining-nums; font-size: 1.3rem; font-weight: 500; line-height: 1.5; color: var(--green-deep); word-break: keep-all; overflow-wrap: anywhere; }
     .ig-card-desc { grid-area: desc; margin-top: .4rem; font-size: .85rem; color: var(--text-mid); line-height: 1.85; text-wrap: pretty; line-break: strict; }
     @media (min-width: 561px) { .ig-card-desc { word-break: auto-phrase; } }
     .ig-card-actions { grid-area: actions; display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
@@ -181,6 +181,13 @@
       .ig-card--text .ig-card-inner { grid-template-columns: minmax(0,1fr); grid-template-areas: "head" "desc" "actions" "note"; }
     }
     /* IGFOLLOW:CSS:END */
+    /* 見出しを言葉の途中で切れにくくする */
+    h1, h2, .section-title { word-break: auto-phrase; text-wrap: balance; overflow-wrap: break-word; }
+    @supports (word-break: auto-phrase) { h1, h2, .section-title { text-wrap: pretty; } }
+    @media (max-width: 480px) { .article-hero h1 { font-size: 1.6rem; } }
+    /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
+    @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
+    @media (max-height: 760px) { .mobile-nav { gap: .8rem; } }
 </style>
 </head>
 <body>
@@ -192,7 +199,7 @@
       <a href="/#brands">取扱ブランド</a>
       <a href="/#ingredients">成分</a>
       <a href="/#reviews">レビュー</a>
-      <a href="/#stores">取扱店</a>
+      <a href="/#stores">ご購入について</a>
       <a href="/blog/">ブログ</a>
       <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-nav">SHOP NOW</a>
     </nav>
@@ -208,8 +215,11 @@
     <a href="/#brands" class="mobile-link">取扱ブランド</a>
     <a href="/#ingredients" class="mobile-link">成分</a>
     <a href="/#reviews" class="mobile-link">レビュー</a>
-    <a href="/#stores" class="mobile-link">取扱店</a>
+    <a href="/#stores" class="mobile-link">ご購入について</a>
     <a href="/blog/" class="mobile-link">ブログ</a>
+    <a href="/hajimete/" class="mobile-link">はじめての方へ</a>
+    <a href="/faq/" class="mobile-link">よくあるご質問</a>
+    <a href="/gift/" class="mobile-link">贈りもの</a>
     <a href="/members/" target="_blank" rel="noopener" class="mobile-link">MEMBER ONLY</a>
     <a href="https://luminove.stores.jp/" target="_blank" rel="noopener" class="btn-primary mobile-link">SHOP NOW</a>
   </nav>
@@ -413,10 +423,14 @@
         <ul>
           <li><a href="/#brands">取扱ブランド一覧</a></li>
           <li><a href="/#about">ブランドストーリー</a></li>
+          <li><a href="/hajimete/">はじめての方へ</a></li>
+          <li><a href="/faq/">よくあるご質問</a></li>
+          <li><a href="/gift/">贈りもの</a></li>
           <li><a href="/blog/">ブログ</a></li>
           <li><a href="/#supervisor">LUMINOVEの商品選定について</a></li>
           <li><a href="/doctor/">医師紹介</a></li>
           <li><a href="/members/" target="_blank" rel="noopener">MEMBER ONLY</a></li>
+          <li><a href="/privacy/">プライバシーについて</a></li>
           <li><a href="mailto:info@luminove.online">お問い合わせ</a></li>
         </ul>
       </div>
@@ -433,7 +447,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 LUMINOVE. All rights reserved.</p>
+      <p>© 2027 LUMINOVE. All rights reserved.</p>
       <a href="https://luminove.stores.jp/privacy_policy" target="_blank" rel="noopener">プライバシーポリシー</a>
       <a href="https://luminove.stores.jp/tokushoho" target="_blank" rel="noopener">特定商取引法に基づく表示</a>
     </div>
