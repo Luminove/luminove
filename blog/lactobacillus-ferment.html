@@ -188,6 +188,42 @@
     /* メニュー：せまいパソコン幅では間を詰めて、1行に収める */
     @media (min-width: 769px) and (max-width: 1200px) { #header nav { gap: clamp(.9rem, 2vw, 2rem); } #header nav a { letter-spacing: .04em; } #header nav .btn-nav { padding: .55rem 1.1rem; } }
     @media (max-height: 760px) { .mobile-nav { gap: .8rem; } }
+    /* BUYBOX:CSS:START */
+    /* 購入の箱（data/build-buy-box.js が管理。直すときはスクリプト側を直して --write） */
+    .buy-box { max-width: 720px; margin: 0 auto 2.5rem; padding: 0 5%; }
+    .article-body + .buy-box--bottom { margin-top: -3.5rem; margin-bottom: 3rem; }
+    .buy-box-inner { background: var(--warm-white); border: 1px solid var(--green-pale); border-radius: var(--radius); padding: 1.2rem 1.5rem 1.1rem; }
+    .buy-box-title { font-size: .72rem; letter-spacing: .15em; font-weight: 600; color: var(--green-mid); line-height: 1.6; margin: 0 0 .3rem; }
+    .buy-list { list-style: none; margin: 0; padding: 0; }
+    .buy-item { display: grid; grid-template-columns: 88px minmax(0,1fr) auto; grid-template-areas: "img info actions"; column-gap: 1.1rem; align-items: center; padding: .9rem 0; border-top: 1px solid var(--green-pale); }
+    .buy-item:first-child { border-top: 0; padding-top: .5rem; }
+    .buy-img { grid-area: img; display: block; aspect-ratio: 1; border-radius: 8px; border: 1px solid var(--green-pale); background: #fff; overflow: hidden; }
+    .buy-img img { width: 100%; height: 100%; object-fit: cover; }
+    .buy-info { grid-area: info; min-width: 0; }
+    .buy-name { font-size: .95rem; font-weight: 600; color: var(--text-dark); line-height: 1.6; margin: 0 0 .2rem; }
+    .buy-name span { display: inline-block; }
+    .buy-price { font-size: .95rem; font-weight: 500; color: var(--text-dark); line-height: 1.6; margin: 0; }
+    .buy-price .vol { font-size: .8rem; font-weight: 400; color: var(--text-mid); margin-right: .4rem; }
+    .buy-price .tax { font-size: .75rem; font-weight: 400; color: var(--text-mid); }
+    .buy-actions { grid-area: actions; display: flex; flex-direction: column; gap: .45rem; }
+    .buy-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: .45rem 1.2rem; border-radius: 50px; font-size: .8rem; font-weight: 500; letter-spacing: .04em; line-height: 1.45; text-align: center; white-space: nowrap; transition: background var(--transition), transform var(--transition); }
+    .buy-btn small { font-size: .88em; }
+    .buy-btn-primary { background: var(--green-deep); color: #fff; }
+    .buy-btn-primary:hover { background: var(--green-mid); transform: translateY(-2px); }
+    .buy-btn-sub { background: #fff; color: var(--green-deep); border: 1px solid var(--green-light); }
+    .buy-btn-sub:hover { background: var(--green-mist); transform: translateY(-2px); }
+    .buy-note { font-size: .75rem; color: var(--text-mid); line-height: 1.7; margin: .2rem 0 0; padding-top: .7rem; border-top: 1px solid var(--green-pale); }
+    .buy-note span { display: inline-block; }
+    @media (max-width: 560px) {
+      .buy-box-inner { padding: 1.1rem 1rem 1rem; }
+      .buy-item { grid-template-columns: 76px minmax(0,1fr); grid-template-areas: "img info" "actions actions"; column-gap: .9rem; row-gap: .7rem; }
+      .buy-actions { flex-direction: row; flex-wrap: wrap; gap: .4rem; }
+      .buy-btn { flex: 1 1 auto; min-height: 44px; padding: .45rem .7rem; font-size: .78rem; letter-spacing: .02em; }
+    }
+    @media (max-width: 389px) {
+      .buy-btn { padding: .45rem .5rem; font-size: .76rem; letter-spacing: 0; }
+    }
+    /* BUYBOX:CSS:END */
 </style>
 </head>
 <body>
@@ -250,6 +286,28 @@
     <span class="label">結論</span>
     <p>乳酸桿菌培養溶解質は、乳酸菌の発酵・培養から得られる<strong>保湿成分</strong>。うるおいで肌コンディションを整える「縁の下の名脇役」で、グルタチオンやコラーゲンなどの主役成分と組み合わせて配合されるのが定番です。</p>
   </div>
+
+  <!-- BUYBOX:TOP:START -->
+  <aside class="buy-box buy-box--top" aria-labelledby="buy-box-top-title" data-slug="lactobacillus-ferment">
+    <div class="buy-box-inner">
+      <p class="buy-box-title" id="buy-box-top-title">この記事で紹介している商品</p>
+      <ul class="buy-list">
+        <li class="buy-item">
+          <a class="buy-img buy-cta-top-page" href="/products/glucola-skin.html" tabindex="-1" aria-hidden="true"><img src="/images/product-skin.webp" width="1400" height="1400" alt="" loading="lazy" decoding="async" /></a>
+          <div class="buy-info">
+            <p class="buy-name"><span>グルコラ</span> <span>スキン（化粧水）</span></p>
+            <p class="buy-price"><span class="vol">150ml</span>¥3,500<span class="tax">（税込）</span></p>
+          </div>
+          <div class="buy-actions">
+            <a class="buy-btn buy-btn-primary buy-cta-top-stores" href="https://luminove.stores.jp/items/679c7a41be9f7e04f4d0f9f9" target="_blank" rel="noopener" aria-label="グルコラ スキン（化粧水）をショップ（STORES）で見る">ショップで見る<small>（STORES）</small></a>
+            <a class="buy-btn buy-btn-sub buy-cta-top-page" href="/products/glucola-skin.html" aria-label="グルコラ スキン（化粧水）の商品ページを見る">商品ページを見る</a>
+          </div>
+        </li>
+      </ul>
+      <p class="buy-note"><span>「ショップで見る」を押すと、</span><span>お店（STORES）のページが開きます。</span></p>
+    </div>
+  </aside>
+  <!-- BUYBOX:TOP:END -->
 
   <div class="article-body">
 
@@ -359,6 +417,39 @@
     </div>
   </div>
   <!-- CTA:END -->
+
+  <!-- BUYBOX:BOTTOM:START -->
+  <aside class="buy-box buy-box--bottom" aria-labelledby="buy-box-bottom-title" data-slug="lactobacillus-ferment">
+    <div class="buy-box-inner">
+      <p class="buy-box-title" id="buy-box-bottom-title">この記事で紹介している商品</p>
+      <ul class="buy-list">
+        <li class="buy-item">
+          <a class="buy-img buy-cta-bottom-page" href="/products/glucola-skin.html" tabindex="-1" aria-hidden="true"><img src="/images/product-skin.webp" width="1400" height="1400" alt="" loading="lazy" decoding="async" /></a>
+          <div class="buy-info">
+            <p class="buy-name"><span>グルコラ</span> <span>スキン（化粧水）</span></p>
+            <p class="buy-price"><span class="vol">150ml</span>¥3,500<span class="tax">（税込）</span></p>
+          </div>
+          <div class="buy-actions">
+            <a class="buy-btn buy-btn-primary buy-cta-bottom-stores" href="https://luminove.stores.jp/items/679c7a41be9f7e04f4d0f9f9" target="_blank" rel="noopener" aria-label="グルコラ スキン（化粧水）をショップ（STORES）で見る">ショップで見る<small>（STORES）</small></a>
+            <a class="buy-btn buy-btn-sub buy-cta-bottom-page" href="/products/glucola-skin.html" aria-label="グルコラ スキン（化粧水）の商品ページを見る">商品ページを見る</a>
+          </div>
+        </li>
+        <li class="buy-item">
+          <a class="buy-img buy-cta-bottom-page" href="/products/glucola-lotion.html" tabindex="-1" aria-hidden="true"><img src="/images/product-lotion.webp" width="1400" height="1400" alt="" loading="lazy" decoding="async" /></a>
+          <div class="buy-info">
+            <p class="buy-name"><span>グルコラ</span> <span>ローション（乳液）</span></p>
+            <p class="buy-price"><span class="vol">100ml</span>¥3,800<span class="tax">（税込）</span></p>
+          </div>
+          <div class="buy-actions">
+            <a class="buy-btn buy-btn-primary buy-cta-bottom-stores" href="https://luminove.stores.jp/items/679c7ab5a39907055a1726f2" target="_blank" rel="noopener" aria-label="グルコラ ローション（乳液）をショップ（STORES）で見る">ショップで見る<small>（STORES）</small></a>
+            <a class="buy-btn buy-btn-sub buy-cta-bottom-page" href="/products/glucola-lotion.html" aria-label="グルコラ ローション（乳液）の商品ページを見る">商品ページを見る</a>
+          </div>
+        </li>
+      </ul>
+      <p class="buy-note"><span>「ショップで見る」を押すと、</span><span>お店（STORES）のページが開きます。</span></p>
+    </div>
+  </aside>
+  <!-- BUYBOX:BOTTOM:END -->
 
   <section class="related-section">
     <h2>関連記事・関連商品</h2>

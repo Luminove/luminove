@@ -28,6 +28,16 @@
         "curlyshyll-repair-ampoule",
         "white-lily-silky-oil-serum"
       ]
+    },
+    "lactobacillus-ferment": {
+      "ingredient": "乳酸桿菌培養溶解質",
+      "top": [
+        "glucola-skin"
+      ],
+      "bottom": [
+        "glucola-skin",
+        "glucola-lotion"
+      ]
     }
   },
   "photo_position": {
