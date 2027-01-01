@@ -6,6 +6,22 @@
     "articles.<記事のslug>.ingredient": "成分の記事のときだけ書く。data/ingredients.json の全成分にこの名前がない商品は、箱に出せない（エラーになる）",
     "photo_position.<商品>": "写真を正方形に切り抜くときの位置（CSS の object-position）。書かなければ中央"
   },
-  "articles": {},
-  "photo_position": {}
+  "articles": {
+    "winter-cream-how-to-choose": {
+      "top": [
+        "glucola-mg-cream",
+        "rejun-pdrn-cream",
+        "rg3-vital-cream"
+      ],
+      "bottom": [
+        "glucola-mg-cream",
+        "rejun-pdrn-cream",
+        "rg3-vital-cream"
+      ]
+    }
+  },
+  "photo_position": {
+    "rejun-pdrn-cream": "center 85%",
+    "rg3-vital-cream": "70% center"
+  }
 }
