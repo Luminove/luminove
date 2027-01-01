@@ -38,6 +38,19 @@
         "glucola-skin",
         "glucola-lotion"
       ]
+    },
+    "glutathione-vs-vitamin-c": {
+      "ingredient": "グルタチオン",
+      "bottom": [
+        "glucola-serum"
+      ]
+    },
+    "glutathione-vs-niacinamide": {
+      "ingredient": "グルタチオン",
+      "bottom": [
+        "glucola-serum",
+        "glucola-skin"
+      ]
     }
   },
   "photo_position": {
