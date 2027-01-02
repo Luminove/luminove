@@ -351,6 +351,12 @@
     .spec-table th, .spec-table td { text-align: left; padding: .6rem 0; overflow-wrap: break-word; word-break: break-word; }
     .spec-table th { width: 8rem; color: var(--text-dark); font-weight: 500; }
 
+    .set-photos { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; margin-bottom: 1.5rem; }
+    .set-photos figure { margin: 0; }
+    .set-photos img { display: block; width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
+    .set-photos figcaption { margin-top: .6rem; text-align: center; font-size: .84rem; line-height: 1.7; color: var(--text-mid); }
+    .set-photos figcaption strong { display: block; color: var(--green-deep); font-weight: 500; }
+    .set-photos figcaption span { display: inline-block; margin: 0 .35em; white-space: nowrap; }
     .set-table { width: 100%; font-size: .88rem; color: var(--text-mid); margin-bottom: 1.5rem; border-collapse: collapse; }
     .set-table th, .set-table td { text-align: left; padding: .8rem; border: 1px solid var(--green-pale); }
     .set-table th { background: var(--green-mist); color: var(--green-deep); font-weight: 500; }
@@ -536,8 +542,15 @@
 
     <section class="article-section">
       <h2>A set・B setの違い</h2>
-      <div class="article-img">
-        <img src="../images/a-plus-patch-ab-compare.webp" alt="A+スポットパッチ A setとB setのサイズ比較" loading="lazy" />
+      <div class="set-photos">
+        <figure>
+          <img src="../images/product-spotpatch-aplus.webp" width="1000" height="1000" alt="A+スポットパッチ A setの箱" loading="lazy" decoding="async" />
+          <figcaption><strong>A set</strong><span>10mm×30枚</span><span>12mm×15枚</span></figcaption>
+        </figure>
+        <figure>
+          <img src="../images/product-spotpatch-aplus-b.webp" width="1000" height="1000" alt="A+スポットパッチ B setの箱" loading="lazy" decoding="async" />
+          <figcaption><strong>B set</strong><span>10mm×15枚</span><span>12mm×30枚</span></figcaption>
+        </figure>
       </div>
       <table class="set-table">
         <tr><th>セット</th><th>内容量</th><th>おすすめ</th></tr>
